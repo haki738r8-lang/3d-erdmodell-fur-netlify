@@ -1,0 +1,723 @@
+{
+ "area": "move",
+ "axes": {
+  "vehicles": "Z up, +X forward, metres, origin on ground at centre",
+  "mvPed": "EXCEPTION: standard glTF Y up, +Z forward, skinned (JOINTS_0 u8, WEIGHTS_0 normalized u8), clips \"walk\" (in place, loop) and \"idle\" (loop)",
+  "mvPedFar": "Z up, +X forward, static"
+ },
+ "materials": {
+  "paint": "multiply with the car colour (neutral near-white base, only dark lines/AO in the texture)",
+  "glass": "opaque dark glass, interior silhouettes painted in the texture; add sky reflection from the normal",
+  "lampF": "headlights, use as emissive mask at night",
+  "lampR": "tail lights incl. reversing/indicator segments",
+  "trim": "everything else, never tint",
+  "person": "alphaMode MASK .4, double sided (hair)"
+ },
+ "vehicles": {
+  "mvSedan": {
+   "notes": "four-door saloon",
+   "lod": {
+    "near": {
+     "file": "mvSedan_near.glb",
+     "triangles": 13985,
+     "dimensions": [
+      4.778,
+      1.931,
+      1.44
+     ],
+     "min": [
+      -2.386,
+      -0.965,
+      0.0
+     ],
+     "bytes": 442508,
+     "primitives": [
+      "paint",
+      "glass",
+      "lampF",
+      "lampR",
+      "trim"
+     ],
+     "texture": "mvSedan.webp"
+    },
+    "far": {
+     "file": "mvSedan_far.glb",
+     "triangles": 868,
+     "dimensions": [
+      4.758,
+      1.917,
+      1.436
+     ],
+     "min": [
+      -2.378,
+      -0.958,
+      0.0
+     ],
+     "bytes": 36448,
+     "primitives": [
+      "paint",
+      "glass",
+      "lampF",
+      "lampR",
+      "trim"
+     ],
+     "texture": "mvSedan_far.webp"
+    }
+   },
+   "wheelRadius": 0.325,
+   "axlesX": [
+    1.5,
+    -1.32
+   ]
+  },
+  "mvHatch": {
+   "notes": "five-door compact",
+   "lod": {
+    "near": {
+     "file": "mvHatch_near.glb",
+     "triangles": 13981,
+     "dimensions": [
+      4.287,
+      1.91,
+      1.478
+     ],
+     "min": [
+      -2.14,
+      -0.955,
+      0.0
+     ],
+     "bytes": 442576,
+     "primitives": [
+      "paint",
+      "glass",
+      "lampF",
+      "lampR",
+      "trim"
+     ],
+     "texture": "mvHatch.webp"
+    },
+    "far": {
+     "file": "mvHatch_far.glb",
+     "triangles": 854,
+     "dimensions": [
+      4.245,
+      1.897,
+      1.47
+     ],
+     "min": [
+      -2.128,
+      -0.948,
+      0.0
+     ],
+     "bytes": 36208,
+     "primitives": [
+      "paint",
+      "glass",
+      "lampF",
+      "lampR",
+      "trim"
+     ],
+     "texture": "mvHatch_far.webp"
+    }
+   },
+   "wheelRadius": 0.325,
+   "axlesX": [
+    1.275,
+    -1.355
+   ]
+  },
+  "mvKombi": {
+   "notes": "estate, roof rails, glass roof",
+   "lod": {
+    "near": {
+     "file": "mvKombi_near.glb",
+     "triangles": 14229,
+     "dimensions": [
+      4.795,
+      1.936,
+      1.493
+     ],
+     "min": [
+      -2.393,
+      -0.968,
+      0.0
+     ],
+     "bytes": 448872,
+     "primitives": [
+      "paint",
+      "glass",
+      "lampF",
+      "lampR",
+      "trim"
+     ],
+     "texture": "mvKombi.webp"
+    },
+    "far": {
+     "file": "mvKombi_far.glb",
+     "triangles": 864,
+     "dimensions": [
+      4.773,
+      1.922,
+      1.459
+     ],
+     "min": [
+      -2.387,
+      -0.961,
+      0.0
+     ],
+     "bytes": 35912,
+     "primitives": [
+      "paint",
+      "glass",
+      "lampF",
+      "lampR",
+      "trim"
+     ],
+     "texture": "mvKombi_far.webp"
+    }
+   },
+   "wheelRadius": 0.325,
+   "axlesX": [
+    1.51,
+    -1.31
+   ]
+  },
+  "mvSUV": {
+   "notes": "SUV, black cladding, full-width tail light",
+   "lod": {
+    "near": {
+     "file": "mvSUV_near.glb",
+     "triangles": 14231,
+     "dimensions": [
+      4.529,
+      1.956,
+      1.687
+     ],
+     "min": [
+      -2.26,
+      -0.978,
+      0.0
+     ],
+     "bytes": 450060,
+     "primitives": [
+      "paint",
+      "glass",
+      "lampF",
+      "lampR",
+      "trim"
+     ],
+     "texture": "mvSUV.webp"
+    },
+    "far": {
+     "file": "mvSUV_far.glb",
+     "triangles": 852,
+     "dimensions": [
+      4.488,
+      1.943,
+      1.67
+     ],
+     "min": [
+      -2.258,
+      -0.971,
+      0.0
+     ],
+     "bytes": 35616,
+     "primitives": [
+      "paint",
+      "glass",
+      "lampF",
+      "lampR",
+      "trim"
+     ],
+     "texture": "mvSUV_far.webp"
+    }
+   },
+   "wheelRadius": 0.365,
+   "axlesX": [
+    1.37,
+    -1.32
+   ]
+  },
+  "mvVan": {
+   "notes": "passenger van, sliding door shut lines on both sides",
+   "lod": {
+    "near": {
+     "file": "mvVan_near.glb",
+     "triangles": 14184,
+     "dimensions": [
+      5.261,
+      2.25,
+      1.97
+     ],
+     "min": [
+      -2.625,
+      -1.125,
+      0.0
+     ],
+     "bytes": 448620,
+     "primitives": [
+      "paint",
+      "glass",
+      "lampF",
+      "lampR",
+      "trim"
+     ],
+     "texture": "mvVan.webp"
+    },
+    "far": {
+     "file": "mvVan_far.glb",
+     "triangles": 862,
+     "dimensions": [
+      5.211,
+      2.237,
+      1.95
+     ],
+     "min": [
+      -2.6,
+      -1.118,
+      0.0
+     ],
+     "bytes": 35676,
+     "primitives": [
+      "paint",
+      "glass",
+      "lampF",
+      "lampR",
+      "trim"
+     ],
+     "texture": "mvVan_far.webp"
+    }
+   },
+   "wheelRadius": 0.345,
+   "axlesX": [
+    1.695,
+    -1.585
+   ]
+  },
+  "mvTruck": {
+   "notes": "7.5 t box truck; cab = paint, box body stays white (trim)",
+   "lod": {
+    "near": {
+     "file": "mvTruck_near.glb",
+     "triangles": 13946,
+     "dimensions": [
+      7.171,
+      2.678,
+      3.395
+     ],
+     "min": [
+      -3.465,
+      -1.339,
+      0.0
+     ],
+     "bytes": 451340,
+     "primitives": [
+      "paint",
+      "glass",
+      "lampF",
+      "lampR",
+      "trim"
+     ],
+     "texture": "mvTruck.webp"
+    },
+    "far": {
+     "file": "mvTruck_far.glb",
+     "triangles": 618,
+     "dimensions": [
+      7.126,
+      2.42,
+      3.35
+     ],
+     "min": [
+      -3.445,
+      -1.21,
+      0.01
+     ],
+     "bytes": 29336,
+     "primitives": [
+      "paint",
+      "glass",
+      "lampF",
+      "lampR",
+      "trim"
+     ],
+     "texture": "mvTruck_far.webp"
+    }
+   },
+   "wheelRadius": 0.4,
+   "axlesX": [
+    2.74,
+    -2.02
+   ]
+  },
+  "mvBus": {
+   "notes": "12 m low-floor city bus; doors on the right (-Y); LED destination",
+   "lod": {
+    "near": {
+     "file": "mvBus_near.glb",
+     "triangles": 17150,
+     "dimensions": [
+      12.051,
+      2.905,
+      3.258
+     ],
+     "min": [
+      -6.013,
+      -1.453,
+      0.0
+     ],
+     "bytes": 506496,
+     "primitives": [
+      "paint",
+      "glass",
+      "lampF",
+      "lampR",
+      "trim"
+     ],
+     "texture": "mvBus.webp"
+    },
+    "far": {
+     "file": "mvBus_far.glb",
+     "triangles": 889,
+     "dimensions": [
+      11.972,
+      2.571,
+      3.196
+     ],
+     "min": [
+      -5.974,
+      -1.285,
+      0.024
+     ],
+     "bytes": 37288,
+     "primitives": [
+      "paint",
+      "glass",
+      "lampF",
+      "lampR",
+      "trim"
+     ],
+     "texture": "mvBus_far.webp"
+    }
+   },
+   "wheelRadius": 0.485,
+   "axlesX": [
+    3.3,
+    -2.6
+   ]
+  },
+  "mvTram": {
+   "notes": "30 m five-module bidirectional tram, one rigid mesh; +X end has lampF, -X end lampR; pantograph top at 4.7 m",
+   "lod": {
+    "near": {
+     "file": "mvTram_near.glb",
+     "triangles": 24204,
+     "dimensions": [
+      30.005,
+      2.83,
+      4.731
+     ],
+     "min": [
+      -15.003,
+      -1.415,
+      0.006
+     ],
+     "bytes": 683548,
+     "primitives": [
+      "paint",
+      "glass",
+      "lampF",
+      "lampR",
+      "trim"
+     ],
+     "texture": "mvTram.webp"
+    },
+    "far": {
+     "file": "mvTram_far.glb",
+     "triangles": 772,
+     "dimensions": [
+      29.995,
+      2.399,
+      3.35
+     ],
+     "min": [
+      -14.997,
+      -1.2,
+      0.2
+     ],
+     "bytes": 36016,
+     "primitives": [
+      "paint",
+      "glass",
+      "lampF",
+      "lampR",
+      "trim"
+     ],
+     "texture": "mvTram_far.webp"
+    }
+   }
+  },
+  "mvBike": {
+   "notes": "parked on kickstand, leans 5 deg; far has no lamps",
+   "lod": {
+    "near": {
+     "file": "mvBike_near.glb",
+     "triangles": 2480,
+     "dimensions": [
+      1.776,
+      0.662,
+      1.089
+     ],
+     "min": [
+      -0.891,
+      -0.243,
+      0.003
+     ],
+     "bytes": 84764,
+     "primitives": [
+      "paint",
+      "lampF",
+      "lampR",
+      "trim"
+     ],
+     "texture": "mvBike.webp"
+    },
+    "far": {
+     "file": "mvBike_far.glb",
+     "triangles": 152,
+     "dimensions": [
+      1.76,
+      0.607,
+      1.069
+     ],
+     "min": [
+      -0.875,
+      -0.212,
+      0.016
+     ],
+     "bytes": 8144,
+     "primitives": [
+      "paint",
+      "trim"
+     ],
+     "texture": "mvBike.webp"
+    }
+   }
+  }
+ },
+ "pedestrians": {
+  "mvPed1": {
+   "file": "mvPed1.glb",
+   "triangles": 5719,
+   "dimensions": [
+    1.101,
+    1.766,
+    0.489
+   ],
+   "min": [
+    -0.551,
+    -0.002,
+    -0.171
+   ],
+   "bytes": 226300,
+   "primitives": [
+    "person"
+   ],
+   "texture": "mvPed1.webp",
+   "walkSpeed": 1.368,
+   "walkDuration": 0.9595,
+   "idleDuration": 2,
+   "joints": 23,
+   "notes": "man, navy puffer jacket, beanie, jeans"
+  },
+  "mvPed2": {
+   "file": "mvPed2.glb",
+   "triangles": 6407,
+   "dimensions": [
+    1.054,
+    1.732,
+    0.468
+   ],
+   "min": [
+    -0.527,
+    -0.017,
+    -0.157
+   ],
+   "bytes": 262308,
+   "primitives": [
+    "person"
+   ],
+   "texture": "mvPed2.webp",
+   "walkSpeed": 1.367,
+   "walkDuration": 0.9499,
+   "idleDuration": 2,
+   "joints": 23,
+   "notes": "dark-skinned man, olive parka, scarf"
+  },
+  "mvPed3": {
+   "file": "mvPed3.glb",
+   "triangles": 6482,
+   "dimensions": [
+    1.039,
+    1.681,
+    0.506
+   ],
+   "min": [
+    -0.52,
+    -0.016,
+    -0.216
+   ],
+   "bytes": 246024,
+   "primitives": [
+    "person"
+   ],
+   "texture": "mvPed3.webp",
+   "walkSpeed": 1.37,
+   "walkDuration": 0.9046,
+   "idleDuration": 2,
+   "joints": 23,
+   "notes": "older man, grey hair, charcoal wool coat, scarf"
+  },
+  "mvPed4": {
+   "file": "mvPed4.glb",
+   "triangles": 6261,
+   "dimensions": [
+    0.812,
+    1.389,
+    0.403
+   ],
+   "min": [
+    -0.406,
+    -0.009,
+    -0.175
+   ],
+   "bytes": 257164,
+   "primitives": [
+    "person"
+   ],
+   "texture": "mvPed4.webp",
+   "walkSpeed": 1.189,
+   "walkDuration": 0.8398,
+   "idleDuration": 2,
+   "joints": 23,
+   "notes": "woman, long hair, red coat, white scarf, gloves"
+  },
+  "mvPed5": {
+   "file": "mvPed5.glb",
+   "triangles": 6074,
+   "dimensions": [
+    0.962,
+    1.637,
+    0.411
+   ],
+   "min": [
+    -0.481,
+    0.001,
+    -0.156
+   ],
+   "bytes": 247300,
+   "primitives": [
+    "person"
+   ],
+   "texture": "mvPed5.webp",
+   "walkSpeed": 1.375,
+   "walkDuration": 0.8499,
+   "idleDuration": 2,
+   "joints": 23,
+   "notes": "dark-skinned woman, cream long puffer, red beanie, tights"
+  },
+  "mvPed6": {
+   "file": "mvPed6.glb",
+   "triangles": 6616,
+   "dimensions": [
+    1.114,
+    1.82,
+    0.448
+   ],
+   "min": [
+    -0.557,
+    -0.027,
+    -0.127
+   ],
+   "bytes": 252028,
+   "primitives": [
+    "person"
+   ],
+   "texture": "mvPed6.webp",
+   "walkSpeed": 1.369,
+   "walkDuration": 0.9876,
+   "idleDuration": 2,
+   "joints": 23,
+   "notes": "grey-haired man, green sweater, chinos, scarf"
+  },
+  "mvPed7": {
+   "file": "mvPed7.glb",
+   "triangles": 6700,
+   "dimensions": [
+    0.9,
+    1.542,
+    0.431
+   ],
+   "min": [
+    -0.45,
+    -0.018,
+    -0.191
+   ],
+   "bytes": 282412,
+   "primitives": [
+    "person"
+   ],
+   "texture": "mvPed7.webp",
+   "walkSpeed": 1.322,
+   "walkDuration": 0.8398,
+   "idleDuration": 2,
+   "joints": 23,
+   "notes": "blonde woman, teal jacket, backpack"
+  },
+  "mvPed8": {
+   "file": "mvPed8.glb",
+   "triangles": 6782,
+   "dimensions": [
+    0.9,
+    1.542,
+    0.412
+   ],
+   "min": [
+    -0.45,
+    -0.018,
+    -0.171
+   ],
+   "bytes": 284384,
+   "primitives": [
+    "person"
+   ],
+   "texture": "mvPed8.webp",
+   "walkSpeed": 1.322,
+   "walkDuration": 0.8398,
+   "idleDuration": 2,
+   "joints": 23,
+   "notes": "woman, black hair, camel coat, blue scarf"
+  }
+ },
+ "mvPedFar": {
+  "file": "mvPedFar.glb",
+  "triangles": 168,
+  "dimensions": [
+   0.904,
+   0.642,
+   1.779
+  ],
+  "min": [
+   -0.41,
+   -0.321,
+   -0.014
+  ],
+  "bytes": 8880,
+  "primitives": [
+   "paint",
+   "trim"
+  ],
+  "texture": "mvPedFar.webp",
+  "notes": "coat primitive is \"paint\" and can be tinted per person"
+ }
+}

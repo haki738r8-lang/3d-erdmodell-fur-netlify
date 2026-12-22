@@ -1,0 +1,996 @@
+{
+ "area": "veg",
+ "axes": "Z up, metres, origin on the ground",
+ "lodDistances": {
+  "near": [
+   0,
+   35
+  ],
+  "mid": [
+   35,
+   140
+  ],
+  "far": [
+   140,
+   null
+  ],
+  "ground": [
+   0,
+   40
+  ]
+ },
+ "shading": "COLOR_0 (linear) = crown occlusion and tint, multiply with base colour. Leaf normals are crown normals: do NOT flip them on back faces. Far models: no shadow casting/receiving.",
+ "species": {
+  "vegA": {
+   "label": "linden/maple, round crown",
+   "height": 12.69,
+   "crownDiameter": 10.5,
+   "summer": [
+    "vegA_near.glb",
+    "vegA_mid.glb",
+    "vegA_far.glb"
+   ],
+   "winter": [
+    "vegAw_near.glb",
+    "vegAw_mid.glb",
+    "vegAw_far.glb"
+   ]
+  },
+  "vegB": {
+   "label": "plane tree, wide crown, patchy bark",
+   "height": 17.23,
+   "crownDiameter": 16.35,
+   "summer": [
+    "vegB_near.glb",
+    "vegB_mid.glb",
+    "vegB_far.glb"
+   ],
+   "winter": [
+    "vegBw_near.glb",
+    "vegBw_mid.glb",
+    "vegBw_far.glb"
+   ]
+  },
+  "vegC": {
+   "label": "hornbeam/poplar, narrow",
+   "height": 14.83,
+   "crownDiameter": 5.59,
+   "summer": [
+    "vegC_near.glb",
+    "vegC_mid.glb",
+    "vegC_far.glb"
+   ],
+   "winter": [
+    "vegCw_near.glb",
+    "vegCw_mid.glb",
+    "vegCw_far.glb"
+   ]
+  },
+  "vegD": {
+   "label": "young street tree with stakes",
+   "height": 5.61,
+   "crownDiameter": 3.24,
+   "summer": [
+    "vegD_near.glb",
+    "vegD_mid.glb",
+    "vegD_far.glb"
+   ],
+   "winter": [
+    "vegDw_near.glb",
+    "vegDw_mid.glb",
+    "vegDw_far.glb"
+   ]
+  },
+  "vegP": {
+   "label": "fir",
+   "height": 14.57,
+   "crownDiameter": 7.58,
+   "summer": [
+    "vegP_near.glb",
+    "vegP_mid.glb",
+    "vegP_far.glb"
+   ],
+   "winter": [
+    "vegP_near.glb",
+    "vegP_mid.glb",
+    "vegP_far.glb"
+   ]
+  },
+  "vegT": {
+   "label": "date palm",
+   "height": 10.75,
+   "crownDiameter": 7.19,
+   "summer": [
+    "vegT_near.glb",
+    "vegT_mid.glb",
+    "vegT_far.glb"
+   ],
+   "winter": [
+    "vegT_near.glb",
+    "vegT_mid.glb",
+    "vegT_far.glb"
+   ]
+  }
+ },
+ "models": {
+  "vegA_near": {
+   "file": "vegA_near.glb",
+   "triangles": 10084,
+   "dimensions": [
+    9.9,
+    10.5,
+    12.69
+   ],
+   "bytes": 595100,
+   "min": [
+    -4.7,
+    -4.94,
+    -0.01
+   ],
+   "max": [
+    5.2,
+    5.56,
+    12.69
+   ],
+   "textures": [
+    "vegBarkA.webp",
+    "vegLeafAC.webp"
+   ],
+   "drawCalls": 2
+  },
+  "vegA_mid": {
+   "file": "vegA_mid.glb",
+   "triangles": 1504,
+   "dimensions": [
+    11.15,
+    11.45,
+    13.58
+   ],
+   "bytes": 94848,
+   "min": [
+    -5.24,
+    -5.48,
+    -0.01
+   ],
+   "max": [
+    5.92,
+    5.97,
+    13.57
+   ],
+   "textures": [
+    "vegLeafAC.webp"
+   ],
+   "drawCalls": 1
+  },
+  "vegAw_near": {
+   "file": "vegAw_near.glb",
+   "triangles": 9088,
+   "dimensions": [
+    10.49,
+    11.12,
+    13.25
+   ],
+   "bytes": 415160,
+   "min": [
+    -5.05,
+    -5.2,
+    -0.01
+   ],
+   "max": [
+    5.44,
+    5.92,
+    13.24
+   ],
+   "textures": [
+    "vegBarkA.webp",
+    "vegTwig.webp"
+   ],
+   "drawCalls": 2
+  },
+  "vegAw_mid": {
+   "file": "vegAw_mid.glb",
+   "triangles": 1410,
+   "dimensions": [
+    11.03,
+    11.49,
+    13.26
+   ],
+   "bytes": 75708,
+   "min": [
+    -5.4,
+    -5.54,
+    -0.01
+   ],
+   "max": [
+    5.63,
+    5.96,
+    13.26
+   ],
+   "textures": [
+    "vegTwig.webp"
+   ],
+   "drawCalls": 1
+  },
+  "vegB_near": {
+   "file": "vegB_near.glb",
+   "triangles": 11898,
+   "dimensions": [
+    14.93,
+    16.35,
+    17.23
+   ],
+   "bytes": 672648,
+   "min": [
+    -8.23,
+    -8.09,
+    -0.01
+   ],
+   "max": [
+    6.71,
+    8.26,
+    17.22
+   ],
+   "textures": [
+    "vegBarkB.webp",
+    "vegLeafBS.webp"
+   ],
+   "drawCalls": 2
+  },
+  "vegB_mid": {
+   "file": "vegB_mid.glb",
+   "triangles": 1798,
+   "dimensions": [
+    16.66,
+    18.05,
+    17.87
+   ],
+   "bytes": 111660,
+   "min": [
+    -8.98,
+    -9.16,
+    -0.01
+   ],
+   "max": [
+    7.68,
+    8.89,
+    17.87
+   ],
+   "textures": [
+    "vegLeafBS.webp"
+   ],
+   "drawCalls": 1
+  },
+  "vegBw_near": {
+   "file": "vegBw_near.glb",
+   "triangles": 11534,
+   "dimensions": [
+    15.77,
+    17.22,
+    17.5
+   ],
+   "bytes": 493052,
+   "min": [
+    -8.59,
+    -8.45,
+    -0.01
+   ],
+   "max": [
+    7.18,
+    8.77,
+    17.49
+   ],
+   "textures": [
+    "vegBarkB.webp",
+    "vegTwig.webp"
+   ],
+   "drawCalls": 2
+  },
+  "vegBw_mid": {
+   "file": "vegBw_mid.glb",
+   "triangles": 1924,
+   "dimensions": [
+    16.02,
+    17.98,
+    18.01
+   ],
+   "bytes": 94704,
+   "min": [
+    -9.06,
+    -8.83,
+    -0.01
+   ],
+   "max": [
+    6.96,
+    9.15,
+    18.01
+   ],
+   "textures": [
+    "vegTwig.webp"
+   ],
+   "drawCalls": 1
+  },
+  "vegC_near": {
+   "file": "vegC_near.glb",
+   "triangles": 10236,
+   "dimensions": [
+    5.19,
+    5.59,
+    14.83
+   ],
+   "bytes": 612176,
+   "min": [
+    -2.47,
+    -2.81,
+    -0.0
+   ],
+   "max": [
+    2.72,
+    2.79,
+    14.82
+   ],
+   "textures": [
+    "vegBarkC.webp",
+    "vegLeafAC.webp"
+   ],
+   "drawCalls": 2
+  },
+  "vegC_mid": {
+   "file": "vegC_mid.glb",
+   "triangles": 1454,
+   "dimensions": [
+    6.39,
+    6.61,
+    15.36
+   ],
+   "bytes": 90300,
+   "min": [
+    -3.16,
+    -3.51,
+    -0.0
+   ],
+   "max": [
+    3.23,
+    3.09,
+    15.36
+   ],
+   "textures": [
+    "vegLeafAC.webp"
+   ],
+   "drawCalls": 1
+  },
+  "vegCw_near": {
+   "file": "vegCw_near.glb",
+   "triangles": 9108,
+   "dimensions": [
+    5.54,
+    6.14,
+    15.08
+   ],
+   "bytes": 418340,
+   "min": [
+    -2.63,
+    -3.06,
+    -0.0
+   ],
+   "max": [
+    2.91,
+    3.08,
+    15.08
+   ],
+   "textures": [
+    "vegBarkC.webp",
+    "vegTwig.webp"
+   ],
+   "drawCalls": 2
+  },
+  "vegCw_mid": {
+   "file": "vegCw_mid.glb",
+   "triangles": 1282,
+   "dimensions": [
+    6.27,
+    6.79,
+    15.32
+   ],
+   "bytes": 68100,
+   "min": [
+    -3.31,
+    -3.43,
+    -0.0
+   ],
+   "max": [
+    2.96,
+    3.36,
+    15.32
+   ],
+   "textures": [
+    "vegTwig.webp"
+   ],
+   "drawCalls": 1
+  },
+  "vegD_near": {
+   "file": "vegD_near.glb",
+   "triangles": 3466,
+   "dimensions": [
+    3.04,
+    3.24,
+    5.61
+   ],
+   "bytes": 234288,
+   "min": [
+    -1.37,
+    -1.57,
+    -0.0
+   ],
+   "max": [
+    1.67,
+    1.67,
+    5.61
+   ],
+   "textures": [
+    "vegBarkA.webp",
+    "vegLeafAC.webp"
+   ],
+   "drawCalls": 2,
+   "notes": "small tree, deliberately below 6k triangles"
+  },
+  "vegD_mid": {
+   "file": "vegD_mid.glb",
+   "triangles": 640,
+   "dimensions": [
+    3.27,
+    3.57,
+    5.82
+   ],
+   "bytes": 44632,
+   "min": [
+    -1.55,
+    -1.89,
+    -0.0
+   ],
+   "max": [
+    1.72,
+    1.68,
+    5.82
+   ],
+   "textures": [
+    "vegLeafAC.webp"
+   ],
+   "drawCalls": 1
+  },
+  "vegDw_near": {
+   "file": "vegDw_near.glb",
+   "triangles": 1644,
+   "dimensions": [
+    3.2,
+    3.32,
+    5.86
+   ],
+   "bytes": 90432,
+   "min": [
+    -1.48,
+    -1.72,
+    -0.0
+   ],
+   "max": [
+    1.72,
+    1.6,
+    5.86
+   ],
+   "textures": [
+    "vegBarkA.webp",
+    "vegTwig.webp"
+   ],
+   "drawCalls": 2
+  },
+  "vegDw_mid": {
+   "file": "vegDw_mid.glb",
+   "triangles": 460,
+   "dimensions": [
+    3.54,
+    3.49,
+    6.0
+   ],
+   "bytes": 29140,
+   "min": [
+    -1.67,
+    -1.68,
+    -0.0
+   ],
+   "max": [
+    1.87,
+    1.81,
+    5.99
+   ],
+   "textures": [
+    "vegTwig.webp"
+   ],
+   "drawCalls": 1
+  },
+  "vegP_near": {
+   "file": "vegP_near.glb",
+   "triangles": 8132,
+   "dimensions": [
+    7.2,
+    7.58,
+    14.57
+   ],
+   "bytes": 386420,
+   "min": [
+    -3.65,
+    -3.91,
+    -0.17
+   ],
+   "max": [
+    3.54,
+    3.67,
+    14.4
+   ],
+   "textures": [
+    "vegBarkP.webp",
+    "vegLeafPT.webp"
+   ],
+   "drawCalls": 2
+  },
+  "vegP_mid": {
+   "file": "vegP_mid.glb",
+   "triangles": 1464,
+   "dimensions": [
+    7.38,
+    7.24,
+    15.34
+   ],
+   "bytes": 76140,
+   "min": [
+    -3.74,
+    -3.68,
+    -0.94
+   ],
+   "max": [
+    3.63,
+    3.56,
+    14.4
+   ],
+   "textures": [
+    "vegLeafPT.webp"
+   ],
+   "drawCalls": 1
+  },
+  "vegT_near": {
+   "file": "vegT_near.glb",
+   "triangles": 7552,
+   "dimensions": [
+    6.92,
+    7.19,
+    10.75
+   ],
+   "bytes": 265936,
+   "min": [
+    -3.13,
+    -3.43,
+    -0.02
+   ],
+   "max": [
+    3.78,
+    3.76,
+    10.73
+   ],
+   "textures": [
+    "vegBarkT.webp",
+    "vegLeafPT.webp"
+   ],
+   "drawCalls": 2
+  },
+  "vegT_mid": {
+   "file": "vegT_mid.glb",
+   "triangles": 848,
+   "dimensions": [
+    6.85,
+    7.02,
+    10.5
+   ],
+   "bytes": 34096,
+   "min": [
+    -2.98,
+    -3.57,
+    -0.01
+   ],
+   "max": [
+    3.87,
+    3.46,
+    10.49
+   ],
+   "textures": [
+    "vegLeafPT.webp"
+   ],
+   "drawCalls": 1
+  },
+  "vegGrass": {
+   "file": "vegGrass.glb",
+   "triangles": 241,
+   "dimensions": [
+    1.25,
+    1.24,
+    0.14
+   ],
+   "bytes": 20056,
+   "min": [
+    -0.61,
+    -0.64,
+    -0.01
+   ],
+   "max": [
+    0.64,
+    0.6,
+    0.13
+   ],
+   "textures": [
+    "vegGround.webp"
+   ],
+   "drawCalls": 1,
+   "notes": "1 x 1 m patch, step ~0.93 m, random Z rotation, scale .9-1.15; put a green ground below"
+  },
+  "vegGrassTall": {
+   "file": "vegGrassTall.glb",
+   "triangles": 196,
+   "dimensions": [
+    1.31,
+    1.33,
+    0.53
+   ],
+   "bytes": 14136,
+   "min": [
+    -0.66,
+    -0.64,
+    -0.01
+   ],
+   "max": [
+    0.66,
+    0.69,
+    0.52
+   ],
+   "textures": [
+    "vegGround.webp"
+   ],
+   "drawCalls": 1,
+   "notes": "1 x 1 m meadow patch"
+  },
+  "vegFlowers": {
+   "file": "vegFlowers.glb",
+   "triangles": 254,
+   "dimensions": [
+    1.26,
+    1.29,
+    0.35
+   ],
+   "bytes": 21392,
+   "min": [
+    -0.64,
+    -0.64,
+    -0.03
+   ],
+   "max": [
+    0.63,
+    0.65,
+    0.32
+   ],
+   "textures": [
+    "vegGround.webp"
+   ],
+   "drawCalls": 1,
+   "notes": "1 x 1 m bed, rotate in 90 degree steps"
+  },
+  "vegShrub_near": {
+   "file": "vegShrub_near.glb",
+   "triangles": 3300,
+   "dimensions": [
+    1.35,
+    1.47,
+    1.32
+   ],
+   "bytes": 202732,
+   "min": [
+    -0.62,
+    -0.69,
+    -0.12
+   ],
+   "max": [
+    0.73,
+    0.77,
+    1.19
+   ],
+   "textures": [
+    "vegLeafBS.webp"
+   ],
+   "drawCalls": 1
+  },
+  "vegShrub_mid": {
+   "file": "vegShrub_mid.glb",
+   "triangles": 518,
+   "dimensions": [
+    1.43,
+    1.54,
+    1.42
+   ],
+   "bytes": 37240,
+   "min": [
+    -0.69,
+    -0.76,
+    -0.2
+   ],
+   "max": [
+    0.74,
+    0.77,
+    1.21
+   ],
+   "textures": [
+    "vegLeafBS.webp"
+   ],
+   "drawCalls": 1
+  },
+  "vegHedge": {
+   "file": "vegHedge.glb",
+   "triangles": 668,
+   "dimensions": [
+    1.12,
+    0.86,
+    1.31
+   ],
+   "bytes": 53676,
+   "min": [
+    -0.56,
+    -0.43,
+    0.0
+   ],
+   "max": [
+    0.56,
+    0.43,
+    1.31
+   ],
+   "textures": [
+    "vegLeafBS.webp"
+   ],
+   "drawCalls": 1,
+   "notes": "1 m module, tile along X with step 1.0; leaves overhang 6 cm at both ends"
+  },
+  "vegA_far": {
+   "file": "vegA_far.glb",
+   "triangles": 20,
+   "dimensions": [
+    11.23,
+    11.23,
+    12.81
+   ],
+   "bytes": 2808,
+   "min": [
+    -5.61,
+    -5.61,
+    0.0
+   ],
+   "max": [
+    5.61,
+    5.61,
+    12.81
+   ],
+   "textures": [
+    "vegFar.webp"
+   ],
+   "drawCalls": 1
+  },
+  "vegB_far": {
+   "file": "vegB_far.glb",
+   "triangles": 20,
+   "dimensions": [
+    16.95,
+    16.95,
+    17.43
+   ],
+   "bytes": 2804,
+   "min": [
+    -8.47,
+    -8.47,
+    0.0
+   ],
+   "max": [
+    8.47,
+    8.47,
+    17.43
+   ],
+   "textures": [
+    "vegFar.webp"
+   ],
+   "drawCalls": 1
+  },
+  "vegC_far": {
+   "file": "vegC_far.glb",
+   "triangles": 20,
+   "dimensions": [
+    5.67,
+    5.67,
+    14.97
+   ],
+   "bytes": 2808,
+   "min": [
+    -2.83,
+    -2.83,
+    0.0
+   ],
+   "max": [
+    2.83,
+    2.83,
+    14.97
+   ],
+   "textures": [
+    "vegFar.webp"
+   ],
+   "drawCalls": 1
+  },
+  "vegD_far": {
+   "file": "vegD_far.glb",
+   "triangles": 20,
+   "dimensions": [
+    3.38,
+    3.38,
+    5.67
+   ],
+   "bytes": 2808,
+   "min": [
+    -1.69,
+    -1.69,
+    0.0
+   ],
+   "max": [
+    1.69,
+    1.69,
+    5.67
+   ],
+   "textures": [
+    "vegFar.webp"
+   ],
+   "drawCalls": 1
+  },
+  "vegP_far": {
+   "file": "vegP_far.glb",
+   "triangles": 20,
+   "dimensions": [
+    7.9,
+    7.9,
+    14.54
+   ],
+   "bytes": 2812,
+   "min": [
+    -3.95,
+    -3.95,
+    0.0
+   ],
+   "max": [
+    3.95,
+    3.95,
+    14.54
+   ],
+   "textures": [
+    "vegFar.webp"
+   ],
+   "drawCalls": 1
+  },
+  "vegT_far": {
+   "file": "vegT_far.glb",
+   "triangles": 20,
+   "dimensions": [
+    7.64,
+    7.64,
+    10.84
+   ],
+   "bytes": 2808,
+   "min": [
+    -3.82,
+    -3.82,
+    0.0
+   ],
+   "max": [
+    3.82,
+    3.82,
+    10.84
+   ],
+   "textures": [
+    "vegFar.webp"
+   ],
+   "drawCalls": 1
+  },
+  "vegAw_far": {
+   "file": "vegAw_far.glb",
+   "triangles": 20,
+   "dimensions": [
+    11.95,
+    11.95,
+    13.38
+   ],
+   "bytes": 2816,
+   "min": [
+    -5.98,
+    -5.98,
+    0.0
+   ],
+   "max": [
+    5.98,
+    5.98,
+    13.38
+   ],
+   "textures": [
+    "vegFarW.webp"
+   ],
+   "drawCalls": 1
+  },
+  "vegBw_far": {
+   "file": "vegBw_far.glb",
+   "triangles": 20,
+   "dimensions": [
+    17.72,
+    17.72,
+    17.67
+   ],
+   "bytes": 2812,
+   "min": [
+    -8.86,
+    -8.86,
+    0.0
+   ],
+   "max": [
+    8.86,
+    8.86,
+    17.67
+   ],
+   "textures": [
+    "vegFarW.webp"
+   ],
+   "drawCalls": 1
+  },
+  "vegCw_far": {
+   "file": "vegCw_far.glb",
+   "triangles": 20,
+   "dimensions": [
+    6.23,
+    6.23,
+    15.23
+   ],
+   "bytes": 2812,
+   "min": [
+    -3.11,
+    -3.11,
+    0.0
+   ],
+   "max": [
+    3.11,
+    3.11,
+    15.23
+   ],
+   "textures": [
+    "vegFarW.webp"
+   ],
+   "drawCalls": 1
+  },
+  "vegDw_far": {
+   "file": "vegDw_far.glb",
+   "triangles": 20,
+   "dimensions": [
+    3.48,
+    3.48,
+    5.92
+   ],
+   "bytes": 2816,
+   "min": [
+    -1.74,
+    -1.74,
+    0.0
+   ],
+   "max": [
+    1.74,
+    1.74,
+    5.92
+   ],
+   "textures": [
+    "vegFarW.webp"
+   ],
+   "drawCalls": 1
+  }
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "near": {
+  "triangles": 13981,
+  "dimensions": [
+   4.287,
+   1.91,
+   1.478
+  ],
+  "min": [
+   -2.14,
+   -0.955,
+   0.0
+  ],
+  "bytes": 442576,
+  "primitives": [
+   "paint",
+   "glass",
+   "lampF",
+   "lampR",
+   "trim"
+  ]
+ },
+ "far": {
+  "triangles": 854,
+  "dimensions": [
+   4.245,
+   1.897,
+   1.47
+  ],
+  "min": [
+   -2.128,
+   -0.948,
+   0.0
+  ],
+  "bytes": 36204,
+  "primitives": [
+   "paint",
+   "glass",
+   "lampF",
+   "lampR",
+   "trim"
+  ]
+ },
+ "wheels": {
+  "radius": 0.325,
+  "x": [
+   1.275,
+   -1.355
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+Street furniture and playground set (stX.glb, st_*.webp)
+Models: own work, built with scripts in assets-src/street, except the two below.
+
+Poly Haven (https://polyhaven.com), licence CC0 1.0. Credit is not required, given as courtesy.
+Models (decimated, textures packed into st_ph.webp): fire_hydrant (stHydrant), street_lamp_01 (stLampOld)
+Textures (cropped, recoloured and packed into st_trim.webp / st_detail.webp):
+  hinoki_planks  https://polyhaven.com/a/hinoki_planks
+  wood_planks_grey  https://polyhaven.com/a/wood_planks_grey
+  brown_planks_09  https://polyhaven.com/a/brown_planks_09
+  coated_pine  https://polyhaven.com/a/coated_pine
+  green_metal_rust  https://polyhaven.com/a/green_metal_rust
+  rubberized_track  https://polyhaven.com/a/rubberized_track
+  concrete_wall_008  https://polyhaven.com/a/concrete_wall_008
+  gravel_concrete  https://polyhaven.com/a/gravel_concrete
+  granular_concrete  https://polyhaven.com/a/granular_concrete
+  stone_wall_03  https://polyhaven.com/a/stone_wall_03
+  sand_01  https://polyhaven.com/a/sand_01
+  playground_sand  https://polyhaven.com/a/playground_sand
+  rock_wall_17  https://polyhaven.com/a/rock_wall_17
+  fire_hydrant  https://polyhaven.com/a/fire_hydrant
+  street_lamp_01  https://polyhaven.com/a/street_lamp_01
+Signs, posters, timetable and labels: own drawings, no brands. Lettering rendered with a system font (Liberation Sans / DejaVu Sans).

@@ -1,0 +1,11 @@
+export const LANDMARKS = [
+  { id: 'eiffel', name: 'Eiffelturm', lon: 2.294481, lat: 48.858370, r: 75, range: 620, rot: 45 },
+  { id: 'arc', name: 'Arc de Triomphe', lon: 2.295028, lat: 48.873792, r: 32, range: 230, rot: 26 },
+  { id: 'gate', name: 'Brandenburger Tor', lon: 13.377704, lat: 52.516275, r: 12, range: 170, rot: 84.5 },
+  { id: 'tvtower', name: 'Berliner Fernsehturm', lon: 13.409400, lat: 52.520815, r: 22, range: 620, rot: 0 },
+  { id: 'bigben', name: 'Big Ben', lon: -0.124625, lat: 51.500729, r: 9, range: 260, rot: 8 },
+  { id: 'colosseum', name: 'Kolosseum', lon: 12.492231, lat: 41.890210, r: 85, range: 380, rot: -22 },
+  { id: 'taj', name: 'Taj Mahal', lon: 78.042155, lat: 27.175015, r: 60, range: 330, rot: 0 },
+  { id: 'giza', name: 'Pyramiden von Gizeh', lon: 31.134202, lat: 29.979235, r: 125, range: 900, rot: 0, h: 58 },
+]
+export const CITIES = [['Berlin', 13.4, 52.518], ['Paris', 2.3475, 48.8575], ['London', -0.1246, 51.5025], ['Madrid', -3.7035, 40.4168], ['Rom', 12.4853, 41.8947], ['Wien', 16.3725, 48.2085], ['Istanbul', 28.9784, 41.0082], ['Moskau', 37.6176, 55.7539], ['Stockholm', 18.0686, 59.3293], ['Kairo', 31.2357, 30.0444], ['Lagos', 3.3903, 6.4541], ['Nairobi', 36.8219, -1.2864], ['Kapstadt', 18.4233, -33.9221], ['Dubai', 55.2744, 25.1972], ['Teheran', 51.389, 35.6892], ['Delhi', 77.2295, 28.6129], ['Mumbai', 72.8347, 18.922], ['Bangkok', 100.5018, 13.7563], ['Singapur', 103.8545, 1.2868], ['Jakarta', 106.8272, -6.1754], ['Peking', 116.3913, 39.9055], ['Shanghai', 121.4905, 31.2397], ['Hongkong', 114.1588, 22.2819], ['Seoul', 126.977, 37.5665], ['Tokio', 139.7005, 35.6595], ['Sydney', 151.2108, -33.8615], ['Auckland', 174.7633, -36.8485], ['Honolulu', -157.8583, 21.3069], ['Anchorage', -149.9003, 61.2181], ['San Francisco', -122.3994, 37.7937], ['Los Angeles', -118.2518, 34.0489], ['Vancouver', -123.1207, 49.2827], ['Chicago', -87.6278, 41.8819], ['New York', -73.9857, 40.7580], ['Toronto', -79.3832, 43.6532], ['Mexiko-Stadt', -99.1332, 19.4326], ['Bogotá', -74.0721, 4.711], ['Lima', -77.0428, -12.0464], ['Rio de Janeiro', -43.1822, -22.9711], ['São Paulo', -46.6333, -23.5505], ['Buenos Aires', -58.3816, -34.6037], ['Santiago', -70.6693, -33.4489], ['Reykjavík', -21.9426, 64.1466], ['Dakar', -17.4677, 14.7167], ['Addis Abeba', 38.7578, 8.9806]]

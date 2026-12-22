@@ -1,0 +1,4 @@
+/api/adsb/*   https://api.adsb.lol/v2/:splat   200
+/api/adsb2/*  https://opendata.adsb.fi/api/v2/:splat   200
+/api/nyc/*    https://webcams.nyctmc.org/api/:splat   200
+/api/chm/*    https://dataforgood-fb-data.s3.amazonaws.com/forests/v2/global/dinov3_global_chm_v2_ml3/chm/:splat   200

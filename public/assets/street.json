@@ -1,0 +1,1346 @@
+{
+ "area": "street",
+ "axes": "vertices Z up, +X forward, metres, origin on the ground",
+ "textures": [
+  "st_trim.webp",
+  "st_detail.webp",
+  "st_alpha.webp",
+  "st_ph.webp"
+ ],
+ "materials": {
+  "st": "trim atlas x COLOR_0",
+  "stD": "detail atlas x COLOR_0 (signs, bricks, sand, manhole)",
+  "stPH": "Poly Haven scans x COLOR_0",
+  "stA": "alpha mask .4, double sided (nets, chains)",
+  "glass": "BLEND, no texture",
+  "lampF": "luminaire, make emissive at night",
+  "sigR": "signal red",
+  "sigY": "signal yellow",
+  "sigG": "signal green"
+ },
+ "note": "COLOR_0 (uint16 normalised, linear) holds paint colour, baked ambient occlusion and ground grime. It must be multiplied with the base colour.",
+ "models": {
+  "stSwing": {
+   "file": "stSwing.glb",
+   "triangles": 4224,
+   "dimensions": [
+    2.02,
+    4.52,
+    2.48
+   ],
+   "min": [
+    -1.01,
+    -2.26,
+    -0.02
+   ],
+   "max": [
+    1.01,
+    2.26,
+    2.457
+   ],
+   "materials": [
+    "st",
+    "stA"
+   ],
+   "lod": [
+    {
+     "file": "stSwing.glb",
+     "triangles": 4224,
+     "maxDistance": 30
+    },
+    {
+     "file": "stSwing_far.glb",
+     "triangles": 76,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "swing direction x, 2 seats"
+  },
+  "stNestSwing": {
+   "file": "stNestSwing.glb",
+   "triangles": 2740,
+   "dimensions": [
+    2.3,
+    3.96,
+    2.54
+   ],
+   "min": [
+    -1.15,
+    -1.98,
+    -0.02
+   ],
+   "max": [
+    1.15,
+    1.98,
+    2.523
+   ],
+   "materials": [
+    "st",
+    "stA"
+   ],
+   "lod": [
+    {
+     "file": "stNestSwing.glb",
+     "triangles": 2740,
+     "maxDistance": 30
+    },
+    {
+     "file": "stNestSwing_far.glb",
+     "triangles": 198,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "swing direction x"
+  },
+  "stSlideTower": {
+   "file": "stSlideTower.glb",
+   "triangles": 9982,
+   "dimensions": [
+    4.62,
+    1.77,
+    3.15
+   ],
+   "min": [
+    -1.36,
+    -0.883,
+    -0.02
+   ],
+   "max": [
+    3.258,
+    0.883,
+    3.125
+   ],
+   "materials": [
+    "st"
+   ],
+   "lod": [
+    {
+     "file": "stSlideTower.glb",
+     "triangles": 9982,
+     "maxDistance": 30
+    },
+    {
+     "file": "stSlideTower_far.glb",
+     "triangles": 336,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "slide runs out towards +x, ladder at -x; tower centre is the origin"
+  },
+  "stClimbNet": {
+   "file": "stClimbNet.glb",
+   "triangles": 8140,
+   "dimensions": [
+    5.74,
+    5.73,
+    4.37
+   ],
+   "min": [
+    -2.872,
+    -2.864,
+    -0.02
+   ],
+   "max": [
+    2.872,
+    2.864,
+    4.35
+   ],
+   "materials": [
+    "st"
+   ],
+   "lod": [
+    {
+     "file": "stClimbNet.glb",
+     "triangles": 8140,
+     "maxDistance": 30
+    },
+    {
+     "file": "stClimbNet_far.glb",
+     "triangles": 252,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "8 sided rope pyramid, 4.3 m"
+  },
+  "stSpring": {
+   "file": "stSpring.glb",
+   "triangles": 3406,
+   "dimensions": [
+    1.03,
+    0.57,
+    1.08
+   ],
+   "min": [
+    -0.52,
+    -0.285,
+    -0.02
+   ],
+   "max": [
+    0.512,
+    0.285,
+    1.065
+   ],
+   "materials": [
+    "st"
+   ],
+   "lod": [
+    {
+     "file": "stSpring.glb",
+     "triangles": 3406,
+     "maxDistance": 30
+    },
+    {
+     "file": "stSpring_far.glb",
+     "triangles": 58,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "horse, head towards +x"
+  },
+  "stClimbFrame": {
+   "file": "stClimbFrame.glb",
+   "triangles": 5760,
+   "dimensions": [
+    3.38,
+    2.28,
+    2.19
+   ],
+   "min": [
+    -1.69,
+    -0.59,
+    -0.02
+   ],
+   "max": [
+    1.69,
+    1.69,
+    2.173
+   ],
+   "materials": [
+    "st",
+    "stA"
+   ],
+   "lod": [
+    {
+     "file": "stClimbFrame.glb",
+     "triangles": 5760,
+     "maxDistance": 30
+    },
+    {
+     "file": "stClimbFrame_far.glb",
+     "triangles": 144,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "arch along x, ring/rope gantry on +y"
+  },
+  "stBalance": {
+   "file": "stBalance.glb",
+   "triangles": 1976,
+   "dimensions": [
+    5.75,
+    0.59,
+    1.28
+   ],
+   "min": [
+    -2.85,
+    -0.289,
+    -0.03
+   ],
+   "max": [
+    2.898,
+    0.299,
+    1.25
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "lod": [
+    {
+     "file": "stBalance.glb",
+     "triangles": 1976,
+     "maxDistance": 30
+    },
+    {
+     "file": "stBalance_far.glb",
+     "triangles": 144,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "course along x, 5.7 m"
+  },
+  "stPlayhouse": {
+   "file": "stPlayhouse.glb",
+   "triangles": 8926,
+   "dimensions": [
+    1.96,
+    1.69,
+    1.97
+   ],
+   "min": [
+    -0.98,
+    -0.846,
+    0.0
+   ],
+   "max": [
+    0.98,
+    0.846,
+    1.968
+   ],
+   "materials": [
+    "st"
+   ],
+   "lod": [
+    {
+     "file": "stPlayhouse.glb",
+     "triangles": 8926,
+     "maxDistance": 30
+    },
+    {
+     "file": "stPlayhouse_far.glb",
+     "triangles": 160,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "door at +x"
+  },
+  "stTableTennis": {
+   "file": "stTableTennis.glb",
+   "triangles": 1718,
+   "dimensions": [
+    2.74,
+    1.73,
+    0.93
+   ],
+   "min": [
+    -1.37,
+    -0.863,
+    0.0
+   ],
+   "max": [
+    1.37,
+    0.863,
+    0.929
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "lod": [
+    {
+     "file": "stTableTennis.glb",
+     "triangles": 1718,
+     "maxDistance": 30
+    },
+    {
+     "file": "stTableTennis_far.glb",
+     "triangles": 34,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "long side x, net along y"
+  },
+  "stGoal": {
+   "file": "stGoal.glb",
+   "triangles": 2216,
+   "dimensions": [
+    2.11,
+    7.58,
+    2.55
+   ],
+   "min": [
+    -1.037,
+    -3.788,
+    0.0
+   ],
+   "max": [
+    1.075,
+    3.788,
+    2.546
+   ],
+   "materials": [
+    "st",
+    "stA"
+   ],
+   "lod": [
+    {
+     "file": "stGoal.glb",
+     "triangles": 2216,
+     "maxDistance": 30
+    },
+    {
+     "file": "stGoal_far.glb",
+     "triangles": 94,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "7.32 x 2.44 m, opening faces +x, net is alpha mask; goal line at x=+1.0"
+  },
+  "stBasket": {
+   "file": "stBasket.glb",
+   "triangles": 2122,
+   "dimensions": [
+    2.12,
+    1.5,
+    3.74
+   ],
+   "min": [
+    -1.5,
+    -0.75,
+    -0.02
+   ],
+   "max": [
+    0.617,
+    0.75,
+    3.72
+   ],
+   "materials": [
+    "st",
+    "stD",
+    "stA"
+   ],
+   "lod": [
+    {
+     "file": "stBasket.glb",
+     "triangles": 2122,
+     "maxDistance": 30
+    },
+    {
+     "file": "stBasket_far.glb",
+     "triangles": 84,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "board faces +x; board plane at x=0, pole at x=-1.2, rim 3.05 m"
+  },
+  "stSeesaw": {
+   "file": "stSeesaw.glb",
+   "triangles": 3284,
+   "dimensions": [
+    3.54,
+    0.42,
+    0.89
+   ],
+   "min": [
+    -1.769,
+    -0.21,
+    -0.025
+   ],
+   "max": [
+    1.769,
+    0.21,
+    0.868
+   ],
+   "materials": [
+    "st"
+   ],
+   "lod": [
+    {
+     "file": "stSeesaw.glb",
+     "triangles": 3284,
+     "maxDistance": 30
+    },
+    {
+     "file": "stSeesaw_far.glb",
+     "triangles": 124,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "beam along x"
+  },
+  "stSandbox": {
+   "file": "stSandbox.glb",
+   "triangles": 5156,
+   "dimensions": [
+    3.16,
+    3.16,
+    0.56
+   ],
+   "min": [
+    -1.578,
+    -1.578,
+    -0.05
+   ],
+   "max": [
+    1.578,
+    1.578,
+    0.512
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "lod": [
+    {
+     "file": "stSandbox.glb",
+     "triangles": 5156,
+     "maxDistance": 30
+    },
+    {
+     "file": "stSandbox_far.glb",
+     "triangles": 64,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "3 x 3 m, closed top boards"
+  },
+  "stCarousel": {
+   "file": "stCarousel.glb",
+   "triangles": 5994,
+   "dimensions": [
+    1.9,
+    1.9,
+    0.82
+   ],
+   "min": [
+    -0.95,
+    -0.95,
+    0.0
+   ],
+   "max": [
+    0.95,
+    0.95,
+    0.818
+   ],
+   "materials": [
+    "st"
+   ],
+   "lod": [
+    {
+     "file": "stCarousel.glb",
+     "triangles": 5994,
+     "maxDistance": 30
+    },
+    {
+     "file": "stCarousel_far.glb",
+     "triangles": 227,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "1.9 m"
+  },
+  "stLampModern": {
+   "file": "stLampModern.glb",
+   "triangles": 1450,
+   "dimensions": [
+    1.56,
+    0.44,
+    6.22
+   ],
+   "min": [
+    -0.22,
+    -0.22,
+    -0.02
+   ],
+   "max": [
+    1.338,
+    0.22,
+    6.198
+   ],
+   "materials": [
+    "st",
+    "stD",
+    "lampF"
+   ],
+   "lod": [
+    {
+     "file": "stLampModern.glb",
+     "triangles": 1450,
+     "maxDistance": 25
+    },
+    {
+     "file": "stLampModern_far.glb",
+     "triangles": 30,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "pole at origin, arm to +x, light point about [1.05,0,6.1]"
+  },
+  "stLampOld": {
+   "file": "stLampOld.glb",
+   "triangles": 1380,
+   "dimensions": [
+    0.73,
+    0.6,
+    4.04
+   ],
+   "min": [
+    -0.366,
+    -0.3,
+    -0.02
+   ],
+   "max": [
+    0.367,
+    0.3,
+    4.023
+   ],
+   "materials": [
+    "st",
+    "stPH",
+    "lampF"
+   ],
+   "lod": [
+    {
+     "file": "stLampOld.glb",
+     "triangles": 1380,
+     "maxDistance": 25
+    },
+    {
+     "file": "stLampOld_far.glb",
+     "triangles": 100,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "light point about [0,0,3.45]"
+  },
+  "stBench": {
+   "file": "stBench.glb",
+   "triangles": 850,
+   "dimensions": [
+    0.47,
+    1.8,
+    0.47
+   ],
+   "min": [
+    -0.23,
+    -0.9,
+    0.0
+   ],
+   "max": [
+    0.24,
+    0.9,
+    0.47
+   ],
+   "materials": [
+    "st"
+   ],
+   "lod": [
+    {
+     "file": "stBench.glb",
+     "triangles": 850,
+     "maxDistance": 25
+    },
+    {
+     "file": "stBench_far.glb",
+     "triangles": 28,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "seat length along y, no back"
+  },
+  "stBenchBack": {
+   "file": "stBenchBack.glb",
+   "triangles": 1568,
+   "dimensions": [
+    0.57,
+    1.8,
+    0.9
+   ],
+   "min": [
+    -0.335,
+    -0.9,
+    0.0
+   ],
+   "max": [
+    0.24,
+    0.9,
+    0.9
+   ],
+   "materials": [
+    "st"
+   ],
+   "lod": [
+    {
+     "file": "stBenchBack.glb",
+     "triangles": 1568,
+     "maxDistance": 30
+    },
+    {
+     "file": "stBenchBack_far.glb",
+     "triangles": 40,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "faces +x, length along y"
+  },
+  "stBin": {
+   "file": "stBin.glb",
+   "triangles": 1460,
+   "dimensions": [
+    0.47,
+    0.47,
+    1.1
+   ],
+   "min": [
+    -0.236,
+    -0.236,
+    0.0
+   ],
+   "max": [
+    0.236,
+    0.236,
+    1.1
+   ],
+   "materials": [
+    "st"
+   ],
+   "lod": [
+    {
+     "file": "stBin.glb",
+     "triangles": 1460,
+     "maxDistance": 25
+    },
+    {
+     "file": "stBin_far.glb",
+     "triangles": 28,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "opening all round"
+  },
+  "stBikeRack": {
+   "file": "stBikeRack.glb",
+   "triangles": 1362,
+   "dimensions": [
+    0.91,
+    1.74,
+    0.86
+   ],
+   "min": [
+    -0.455,
+    -0.871,
+    -0.02
+   ],
+   "max": [
+    0.455,
+    0.871,
+    0.844
+   ],
+   "materials": [
+    "st"
+   ],
+   "lod": [
+    {
+     "file": "stBikeRack.glb",
+     "triangles": 1362,
+     "maxDistance": 25
+    },
+    {
+     "file": "stBikeRack_far.glb",
+     "triangles": 72,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "3 hoops spaced .8 m along y, hoops lie in xz"
+  },
+  "stBollard": {
+   "file": "stBollard.glb",
+   "triangles": 788,
+   "dimensions": [
+    0.32,
+    0.32,
+    1.05
+   ],
+   "min": [
+    -0.16,
+    -0.16,
+    -0.02
+   ],
+   "max": [
+    0.16,
+    0.16,
+    1.026
+   ],
+   "materials": [
+    "st"
+   ],
+   "lod": [
+    {
+     "file": "stBollard.glb",
+     "triangles": 788,
+     "maxDistance": 25
+    },
+    {
+     "file": "stBollard_far.glb",
+     "triangles": 28,
+     "maxDistance": 250
+    }
+   ],
+   "notes": ""
+  },
+  "stHydrant": {
+   "file": "stHydrant.glb",
+   "triangles": 1330,
+   "dimensions": [
+    0.52,
+    0.52,
+    0.92
+   ],
+   "min": [
+    -0.26,
+    -0.26,
+    -0.02
+   ],
+   "max": [
+    0.26,
+    0.26,
+    0.897
+   ],
+   "materials": [
+    "st",
+    "stPH"
+   ],
+   "lod": [
+    {
+     "file": "stHydrant.glb",
+     "triangles": 1330,
+     "maxDistance": 25
+    },
+    {
+     "file": "stHydrant_far.glb",
+     "triangles": 104,
+     "maxDistance": 250
+    }
+   ],
+   "notes": ""
+  },
+  "stTraffic": {
+   "file": "stTraffic.glb",
+   "triangles": 1615,
+   "dimensions": [
+    0.72,
+    0.74,
+    3.59
+   ],
+   "min": [
+    -0.24,
+    -0.33,
+    -0.02
+   ],
+   "max": [
+    0.483,
+    0.414,
+    3.57
+   ],
+   "materials": [
+    "st",
+    "sigR",
+    "sigY",
+    "sigG"
+   ],
+   "lod": [
+    {
+     "file": "stTraffic.glb",
+     "triangles": 1615,
+     "maxDistance": 30
+    },
+    {
+     "file": "stTraffic_far.glb",
+     "triangles": 80,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "vehicle head faces +x (towards the traffic), pedestrian head faces +y"
+  },
+  "stBusStop": {
+   "file": "stBusStop.glb",
+   "triangles": 4222,
+   "dimensions": [
+    1.77,
+    4.48,
+    2.97
+   ],
+   "min": [
+    -0.818,
+    -2.45,
+    -0.02
+   ],
+   "max": [
+    0.95,
+    2.03,
+    2.95
+   ],
+   "materials": [
+    "st",
+    "stD",
+    "glass"
+   ],
+   "lod": [
+    {
+     "file": "stBusStop.glb",
+     "triangles": 4222,
+     "maxDistance": 30
+    },
+    {
+     "file": "stBusStop_far.glb",
+     "triangles": 134,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "open side +x (towards the road), length along y, stop sign at -y end"
+  },
+  "stPostBox": {
+   "file": "stPostBox.glb",
+   "triangles": 962,
+   "dimensions": [
+    0.42,
+    0.64,
+    1.3
+   ],
+   "min": [
+    -0.2,
+    -0.32,
+    -0.004
+   ],
+   "max": [
+    0.221,
+    0.32,
+    1.295
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "lod": [
+    {
+     "file": "stPostBox.glb",
+     "triangles": 962,
+     "maxDistance": 25
+    },
+    {
+     "file": "stPostBox_far.glb",
+     "triangles": 38,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "slots face +x"
+  },
+  "stCharger": {
+   "file": "stCharger.glb",
+   "triangles": 1364,
+   "dimensions": [
+    0.31,
+    0.49,
+    1.72
+   ],
+   "min": [
+    -0.15,
+    -0.21,
+    0.0
+   ],
+   "max": [
+    0.163,
+    0.285,
+    1.72
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "lod": [
+    {
+     "file": "stCharger.glb",
+     "triangles": 1364,
+     "maxDistance": 25
+    },
+    {
+     "file": "stCharger_far.glb",
+     "triangles": 22,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "sockets face +x"
+  },
+  "stRecycling": {
+   "file": "stRecycling.glb",
+   "triangles": 2896,
+   "dimensions": [
+    1.53,
+    3.25,
+    1.84
+   ],
+   "min": [
+    -0.765,
+    -1.625,
+    0.0
+   ],
+   "max": [
+    0.765,
+    1.625,
+    1.839
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "lod": [
+    {
+     "file": "stRecycling.glb",
+     "triangles": 2896,
+     "maxDistance": 30
+    },
+    {
+     "file": "stRecycling_far.glb",
+     "triangles": 86,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "pair along y, holes face +x"
+  },
+  "stCabinet": {
+   "file": "stCabinet.glb",
+   "triangles": 1392,
+   "dimensions": [
+    0.42,
+    1.17,
+    1.34
+   ],
+   "min": [
+    -0.205,
+    -0.585,
+    -0.005
+   ],
+   "max": [
+    0.217,
+    0.585,
+    1.335
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "lod": [
+    {
+     "file": "stCabinet.glb",
+     "triangles": 1392,
+     "maxDistance": 25
+    },
+    {
+     "file": "stCabinet_far.glb",
+     "triangles": 30,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "doors face +x"
+  },
+  "stSign": {
+   "file": "stSign.glb",
+   "triangles": 1340,
+   "dimensions": [
+    0.32,
+    0.6,
+    2.79
+   ],
+   "min": [
+    -0.16,
+    -0.3,
+    -0.02
+   ],
+   "max": [
+    0.16,
+    0.3,
+    2.768
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "lod": [
+    {
+     "file": "stSign.glb",
+     "triangles": 1340,
+     "maxDistance": 25
+    },
+    {
+     "file": "stSign_far.glb",
+     "triangles": 22,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "faces +x (parking sign)"
+  },
+  "stFence": {
+   "file": "stFence.glb",
+   "triangles": 170,
+   "dimensions": [
+    1.04,
+    0.07,
+    1.07
+   ],
+   "min": [
+    -0.536,
+    -0.036,
+    0.004
+   ],
+   "max": [
+    0.5,
+    0.036,
+    1.074
+   ],
+   "materials": [
+    "st"
+   ],
+   "lod": [
+    {
+     "file": "stFence.glb",
+     "triangles": 170,
+     "maxDistance": 25
+    },
+    {
+     "file": "stFence_far.glb",
+     "triangles": 18,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "1 m module x -.5..+.5, post at x=-.5; add one more post or module at the end"
+  },
+  "stFenceWood": {
+   "file": "stFenceWood.glb",
+   "triangles": 222,
+   "dimensions": [
+    1.06,
+    0.14,
+    1.01
+   ],
+   "min": [
+    -0.555,
+    -0.1,
+    0.008
+   ],
+   "max": [
+    0.5,
+    0.042,
+    1.017
+   ],
+   "materials": [
+    "st"
+   ],
+   "lod": [
+    {
+     "file": "stFenceWood.glb",
+     "triangles": 222,
+     "maxDistance": 25
+    },
+    {
+     "file": "stFenceWood_far.glb",
+     "triangles": 14,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "1 m module x -.5..+.5, pickets towards +y, post at x=-.5"
+  },
+  "stWall": {
+   "file": "stWall.glb",
+   "triangles": 220,
+   "dimensions": [
+    1.0,
+    0.34,
+    1.59
+   ],
+   "min": [
+    -0.5,
+    -0.17,
+    0.0
+   ],
+   "max": [
+    0.5,
+    0.17,
+    1.595
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "lod": [
+    {
+     "file": "stWall.glb",
+     "triangles": 220,
+     "maxDistance": 25
+    },
+    {
+     "file": "stWall_far.glb",
+     "triangles": 16,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "1 m module x -.5..+.5, brick pattern tiles, height 1.595"
+  },
+  "stTableSet": {
+   "file": "stTableSet.glb",
+   "triangles": 840,
+   "dimensions": [
+    2.08,
+    0.69,
+    0.88
+   ],
+   "min": [
+    -1.03,
+    -0.346,
+    -0.008
+   ],
+   "max": [
+    1.055,
+    0.346,
+    0.872
+   ],
+   "materials": [
+    "st"
+   ],
+   "lod": [
+    {
+     "file": "stTableSet.glb",
+     "triangles": 840,
+     "maxDistance": 25
+    },
+    {
+     "file": "stTableSet_far.glb",
+     "triangles": 82,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "chairs at -x and +x"
+  },
+  "stParasol": {
+   "file": "stParasol.glb",
+   "triangles": 1420,
+   "dimensions": [
+    2.81,
+    2.81,
+    2.67
+   ],
+   "min": [
+    -1.403,
+    -1.403,
+    0.015
+   ],
+   "max": [
+    1.403,
+    1.403,
+    2.69
+   ],
+   "materials": [
+    "st"
+   ],
+   "lod": [
+    {
+     "file": "stParasol.glb",
+     "triangles": 1420,
+     "maxDistance": 25
+    },
+    {
+     "file": "stParasol_far.glb",
+     "triangles": 32,
+     "maxDistance": 250
+    }
+   ],
+   "notes": ""
+  },
+  "stManhole": {
+   "file": "stManhole.glb",
+   "triangles": 36,
+   "dimensions": [
+    0.72,
+    0.72,
+    0.0
+   ],
+   "min": [
+    -0.36,
+    -0.36,
+    0.006
+   ],
+   "max": [
+    0.36,
+    0.36,
+    0.006
+   ],
+   "materials": [
+    "stD"
+   ],
+   "lod": [
+    {
+     "file": "stManhole.glb",
+     "triangles": 36,
+     "maxDistance": 25
+    },
+    {
+     "file": "stManhole_far.glb",
+     "triangles": 4,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "flat disc at z=.006, use on roads/pavement with a small height offset"
+  },
+  "stTrash": {
+   "file": "stTrash.glb",
+   "triangles": 1408,
+   "dimensions": [
+    0.68,
+    1.24,
+    1.0
+   ],
+   "min": [
+    -0.335,
+    -0.61,
+    0.0
+   ],
+   "max": [
+    0.343,
+    0.63,
+    0.998
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "lod": [
+    {
+     "file": "stTrash.glb",
+     "triangles": 1408,
+     "maxDistance": 25
+    },
+    {
+     "file": "stTrash_far.glb",
+     "triangles": 76,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "fronts face about +x"
+  },
+  "stFountain": {
+   "file": "stFountain.glb",
+   "triangles": 3614,
+   "dimensions": [
+    3.86,
+    3.86,
+    1.65
+   ],
+   "min": [
+    -1.93,
+    -1.93,
+    -0.02
+   ],
+   "max": [
+    1.93,
+    1.93,
+    1.63
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "lod": [
+    {
+     "file": "stFountain.glb",
+     "triangles": 3614,
+     "maxDistance": 30
+    },
+    {
+     "file": "stFountain_far.glb",
+     "triangles": 146,
+     "maxDistance": 250
+    }
+   ],
+   "notes": "3.9 m"
+  }
+ }
+}

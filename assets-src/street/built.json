@@ -1,0 +1,1456 @@
+{
+ "stSwing": {
+  "near": {
+   "file": "stSwing.glb",
+   "triangles": 4224,
+   "min": [
+    -1.01,
+    -2.26,
+    -0.02
+   ],
+   "max": [
+    1.01,
+    2.26,
+    2.457
+   ],
+   "materials": [
+    "st",
+    "stA"
+   ],
+   "bytes": 199168
+  },
+  "far": {
+   "file": "stSwing_far.glb",
+   "triangles": 76,
+   "min": [
+    -0.878,
+    -2.131,
+    -0.019
+   ],
+   "max": [
+    0.878,
+    2.131,
+    2.442
+   ],
+   "materials": [
+    "st",
+    "stA"
+   ],
+   "bytes": 7280
+  }
+ },
+ "stNestSwing": {
+  "near": {
+   "file": "stNestSwing.glb",
+   "triangles": 2740,
+   "min": [
+    -1.15,
+    -1.98,
+    -0.02
+   ],
+   "max": [
+    1.15,
+    1.98,
+    2.523
+   ],
+   "materials": [
+    "st",
+    "stA"
+   ],
+   "bytes": 122664
+  },
+  "far": {
+   "file": "stNestSwing_far.glb",
+   "triangles": 198,
+   "min": [
+    -1.002,
+    -1.836,
+    -0.02
+   ],
+   "max": [
+    1.002,
+    1.836,
+    2.512
+   ],
+   "materials": [
+    "st",
+    "stA"
+   ],
+   "bytes": 12748
+  }
+ },
+ "stSlideTower": {
+  "near": {
+   "file": "stSlideTower.glb",
+   "triangles": 9982,
+   "min": [
+    -1.36,
+    -0.883,
+    -0.02
+   ],
+   "max": [
+    3.258,
+    0.883,
+    3.125
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 632632
+  },
+  "far": {
+   "file": "stSlideTower_far.glb",
+   "triangles": 336,
+   "min": [
+    -1.287,
+    -0.861,
+    0.0
+   ],
+   "max": [
+    3.285,
+    0.861,
+    3.062
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 28552
+  }
+ },
+ "stClimbNet": {
+  "near": {
+   "file": "stClimbNet.glb",
+   "triangles": 8140,
+   "min": [
+    -2.872,
+    -2.864,
+    -0.02
+   ],
+   "max": [
+    2.872,
+    2.864,
+    4.35
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 356048
+  },
+  "far": {
+   "file": "stClimbNet_far.glb",
+   "triangles": 252,
+   "min": [
+    -2.742,
+    -2.742,
+    -0.01
+   ],
+   "max": [
+    2.742,
+    2.742,
+    4.35
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 15736
+  }
+ },
+ "stSpring": {
+  "near": {
+   "file": "stSpring.glb",
+   "triangles": 3406,
+   "min": [
+    -0.52,
+    -0.285,
+    -0.02
+   ],
+   "max": [
+    0.512,
+    0.285,
+    1.065
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 172476
+  },
+  "far": {
+   "file": "stSpring_far.glb",
+   "triangles": 58,
+   "min": [
+    -0.4,
+    -0.105,
+    0.0
+   ],
+   "max": [
+    0.505,
+    0.105,
+    1.015
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 4784
+  }
+ },
+ "stClimbFrame": {
+  "near": {
+   "file": "stClimbFrame.glb",
+   "triangles": 5760,
+   "min": [
+    -1.69,
+    -0.59,
+    -0.02
+   ],
+   "max": [
+    1.69,
+    1.69,
+    2.173
+   ],
+   "materials": [
+    "st",
+    "stA"
+   ],
+   "bytes": 235432
+  },
+  "far": {
+   "file": "stClimbFrame_far.glb",
+   "triangles": 144,
+   "min": [
+    -1.574,
+    -0.474,
+    -0.002
+   ],
+   "max": [
+    1.574,
+    0.474,
+    2.167
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 7092
+  }
+ },
+ "stBalance": {
+  "near": {
+   "file": "stBalance.glb",
+   "triangles": 1976,
+   "min": [
+    -2.85,
+    -0.289,
+    -0.03
+   ],
+   "max": [
+    2.898,
+    0.299,
+    1.25
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "bytes": 88036
+  },
+  "far": {
+   "file": "stBalance_far.glb",
+   "triangles": 144,
+   "min": [
+    -2.85,
+    -0.29,
+    0.0
+   ],
+   "max": [
+    2.885,
+    0.3,
+    1.25
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "bytes": 9680
+  }
+ },
+ "stPlayhouse": {
+  "near": {
+   "file": "stPlayhouse.glb",
+   "triangles": 8926,
+   "min": [
+    -0.98,
+    -0.846,
+    0.0
+   ],
+   "max": [
+    0.98,
+    0.846,
+    1.968
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 642832
+  },
+  "far": {
+   "file": "stPlayhouse_far.glb",
+   "triangles": 160,
+   "min": [
+    -0.95,
+    -0.8,
+    0.05
+   ],
+   "max": [
+    0.95,
+    0.8,
+    1.84
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 15344
+  }
+ },
+ "stTableTennis": {
+  "near": {
+   "file": "stTableTennis.glb",
+   "triangles": 1718,
+   "min": [
+    -1.37,
+    -0.863,
+    0.0
+   ],
+   "max": [
+    1.37,
+    0.863,
+    0.929
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "bytes": 136616
+  },
+  "far": {
+   "file": "stTableTennis_far.glb",
+   "triangles": 34,
+   "min": [
+    -1.37,
+    -0.86,
+    0.0
+   ],
+   "max": [
+    1.37,
+    0.86,
+    0.91
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "bytes": 5356
+  }
+ },
+ "stGoal": {
+  "near": {
+   "file": "stGoal.glb",
+   "triangles": 2216,
+   "min": [
+    -1.037,
+    -3.788,
+    0.0
+   ],
+   "max": [
+    1.075,
+    3.788,
+    2.546
+   ],
+   "materials": [
+    "st",
+    "stA"
+   ],
+   "bytes": 137892
+  },
+  "far": {
+   "file": "stGoal_far.glb",
+   "triangles": 94,
+   "min": [
+    -1.017,
+    -3.773,
+    -0.0
+   ],
+   "max": [
+    1.055,
+    3.773,
+    2.54
+   ],
+   "materials": [
+    "st",
+    "stA"
+   ],
+   "bytes": 8076
+  }
+ },
+ "stBasket": {
+  "near": {
+   "file": "stBasket.glb",
+   "triangles": 2122,
+   "min": [
+    -1.5,
+    -0.75,
+    -0.02
+   ],
+   "max": [
+    0.617,
+    0.75,
+    3.72
+   ],
+   "materials": [
+    "st",
+    "stD",
+    "stA"
+   ],
+   "bytes": 113244
+  },
+  "far": {
+   "file": "stBasket_far.glb",
+   "triangles": 84,
+   "min": [
+    -1.27,
+    -0.75,
+    0.0
+   ],
+   "max": [
+    0.612,
+    0.75,
+    3.72
+   ],
+   "materials": [
+    "st",
+    "stD",
+    "stA"
+   ],
+   "bytes": 8040
+  }
+ },
+ "stSeesaw": {
+  "near": {
+   "file": "stSeesaw.glb",
+   "triangles": 3284,
+   "min": [
+    -1.769,
+    -0.21,
+    -0.025
+   ],
+   "max": [
+    1.769,
+    0.21,
+    0.868
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 193468
+  },
+  "far": {
+   "file": "stSeesaw_far.glb",
+   "triangles": 124,
+   "min": [
+    -1.73,
+    -0.18,
+    0.0
+   ],
+   "max": [
+    1.73,
+    0.18,
+    0.87
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 10792
+  }
+ },
+ "stSandbox": {
+  "near": {
+   "file": "stSandbox.glb",
+   "triangles": 5156,
+   "min": [
+    -1.578,
+    -1.578,
+    -0.05
+   ],
+   "max": [
+    1.578,
+    1.578,
+    0.512
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "bytes": 234636
+  },
+  "far": {
+   "file": "stSandbox_far.glb",
+   "triangles": 64,
+   "min": [
+    -1.5,
+    -1.5,
+    0.0
+   ],
+   "max": [
+    1.5,
+    1.5,
+    0.35
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "bytes": 6316
+  }
+ },
+ "stCarousel": {
+  "near": {
+   "file": "stCarousel.glb",
+   "triangles": 5994,
+   "min": [
+    -0.95,
+    -0.95,
+    0.0
+   ],
+   "max": [
+    0.95,
+    0.95,
+    0.818
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 282348
+  },
+  "far": {
+   "file": "stCarousel_far.glb",
+   "triangles": 227,
+   "min": [
+    -0.878,
+    -0.903,
+    0.05
+   ],
+   "max": [
+    0.95,
+    0.903,
+    0.821
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 10868
+  }
+ },
+ "stLampModern": {
+  "near": {
+   "file": "stLampModern.glb",
+   "triangles": 1450,
+   "min": [
+    -0.22,
+    -0.22,
+    -0.02
+   ],
+   "max": [
+    1.338,
+    0.22,
+    6.198
+   ],
+   "materials": [
+    "st",
+    "stD",
+    "lampF"
+   ],
+   "bytes": 68896
+  },
+  "far": {
+   "file": "stLampModern_far.glb",
+   "triangles": 30,
+   "min": [
+    -0.084,
+    -0.14,
+    0.0
+   ],
+   "max": [
+    1.34,
+    0.14,
+    6.199
+   ],
+   "materials": [
+    "st",
+    "lampF"
+   ],
+   "bytes": 4140
+  }
+ },
+ "stLampOld": {
+  "near": {
+   "file": "stLampOld.glb",
+   "triangles": 1380,
+   "min": [
+    -0.366,
+    -0.3,
+    -0.02
+   ],
+   "max": [
+    0.367,
+    0.3,
+    4.023
+   ],
+   "materials": [
+    "st",
+    "stPH",
+    "lampF"
+   ],
+   "bytes": 66564
+  },
+  "far": {
+   "file": "stLampOld_far.glb",
+   "triangles": 100,
+   "min": [
+    -0.163,
+    -0.35,
+    0.0
+   ],
+   "max": [
+    0.163,
+    0.35,
+    4.02
+   ],
+   "materials": [
+    "st",
+    "lampF"
+   ],
+   "bytes": 7416
+  }
+ },
+ "stBench": {
+  "near": {
+   "file": "stBench.glb",
+   "triangles": 850,
+   "min": [
+    -0.23,
+    -0.9,
+    0.0
+   ],
+   "max": [
+    0.24,
+    0.9,
+    0.47
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 60760
+  },
+  "far": {
+   "file": "stBench_far.glb",
+   "triangles": 28,
+   "min": [
+    -0.22,
+    -0.9,
+    0.0
+   ],
+   "max": [
+    0.22,
+    0.9,
+    0.465
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 3800
+  }
+ },
+ "stBenchBack": {
+  "near": {
+   "file": "stBenchBack.glb",
+   "triangles": 1568,
+   "min": [
+    -0.335,
+    -0.9,
+    0.0
+   ],
+   "max": [
+    0.24,
+    0.9,
+    0.9
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 114356
+  },
+  "far": {
+   "file": "stBenchBack_far.glb",
+   "triangles": 40,
+   "min": [
+    -0.326,
+    -0.9,
+    0.0
+   ],
+   "max": [
+    0.22,
+    0.9,
+    0.858
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 4844
+  }
+ },
+ "stBin": {
+  "near": {
+   "file": "stBin.glb",
+   "triangles": 1460,
+   "min": [
+    -0.236,
+    -0.236,
+    0.0
+   ],
+   "max": [
+    0.236,
+    0.236,
+    1.1
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 93336
+  },
+  "far": {
+   "file": "stBin_far.glb",
+   "triangles": 28,
+   "min": [
+    -0.23,
+    -0.23,
+    0.05
+   ],
+   "max": [
+    0.23,
+    0.23,
+    1.03
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 2856
+  }
+ },
+ "stBikeRack": {
+  "near": {
+   "file": "stBikeRack.glb",
+   "triangles": 1362,
+   "min": [
+    -0.455,
+    -0.871,
+    -0.02
+   ],
+   "max": [
+    0.455,
+    0.871,
+    0.844
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 56412
+  },
+  "far": {
+   "file": "stBikeRack_far.glb",
+   "triangles": 72,
+   "min": [
+    -0.404,
+    -0.824,
+    -0.0
+   ],
+   "max": [
+    0.404,
+    0.824,
+    0.844
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 3756
+  }
+ },
+ "stBollard": {
+  "near": {
+   "file": "stBollard.glb",
+   "triangles": 788,
+   "min": [
+    -0.16,
+    -0.16,
+    -0.02
+   ],
+   "max": [
+    0.16,
+    0.16,
+    1.026
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 39120
+  },
+  "far": {
+   "file": "stBollard_far.glb",
+   "triangles": 28,
+   "min": [
+    -0.08,
+    -0.08,
+    0.0
+   ],
+   "max": [
+    0.08,
+    0.08,
+    1.02
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 2848
+  }
+ },
+ "stHydrant": {
+  "near": {
+   "file": "stHydrant.glb",
+   "triangles": 1330,
+   "min": [
+    -0.26,
+    -0.26,
+    -0.02
+   ],
+   "max": [
+    0.26,
+    0.26,
+    0.897
+   ],
+   "materials": [
+    "st",
+    "stPH"
+   ],
+   "bytes": 67868
+  },
+  "far": {
+   "file": "stHydrant_far.glb",
+   "triangles": 104,
+   "min": [
+    -0.097,
+    -0.17,
+    0.0
+   ],
+   "max": [
+    0.16,
+    0.17,
+    0.89
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 6912
+  }
+ },
+ "stTraffic": {
+  "near": {
+   "file": "stTraffic.glb",
+   "triangles": 1615,
+   "min": [
+    -0.24,
+    -0.33,
+    -0.02
+   ],
+   "max": [
+    0.483,
+    0.414,
+    3.57
+   ],
+   "materials": [
+    "st",
+    "sigR",
+    "sigY",
+    "sigG"
+   ],
+   "bytes": 106564
+  },
+  "far": {
+   "file": "stTraffic_far.glb",
+   "triangles": 80,
+   "min": [
+    -0.111,
+    -0.32,
+    -0.02
+   ],
+   "max": [
+    0.445,
+    0.386,
+    3.57
+   ],
+   "materials": [
+    "st",
+    "sigR",
+    "sigY",
+    "sigG"
+   ],
+   "bytes": 9784
+  }
+ },
+ "stBusStop": {
+  "near": {
+   "file": "stBusStop.glb",
+   "triangles": 4222,
+   "min": [
+    -0.818,
+    -2.45,
+    -0.02
+   ],
+   "max": [
+    0.95,
+    2.03,
+    2.95
+   ],
+   "materials": [
+    "st",
+    "stD",
+    "glass"
+   ],
+   "bytes": 334268
+  },
+  "far": {
+   "file": "stBusStop_far.glb",
+   "triangles": 134,
+   "min": [
+    -0.8,
+    -2.33,
+    -0.02
+   ],
+   "max": [
+    0.945,
+    2.03,
+    2.95
+   ],
+   "materials": [
+    "st",
+    "stD",
+    "glass"
+   ],
+   "bytes": 14108
+  }
+ },
+ "stPostBox": {
+  "near": {
+   "file": "stPostBox.glb",
+   "triangles": 962,
+   "min": [
+    -0.2,
+    -0.32,
+    -0.004
+   ],
+   "max": [
+    0.221,
+    0.32,
+    1.295
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "bytes": 73056
+  },
+  "far": {
+   "file": "stPostBox_far.glb",
+   "triangles": 38,
+   "min": [
+    -0.19,
+    -0.31,
+    0.0
+   ],
+   "max": [
+    0.2,
+    0.31,
+    1.265
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "bytes": 5696
+  }
+ },
+ "stCharger": {
+  "near": {
+   "file": "stCharger.glb",
+   "triangles": 1364,
+   "min": [
+    -0.15,
+    -0.21,
+    0.0
+   ],
+   "max": [
+    0.163,
+    0.285,
+    1.72
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "bytes": 72204
+  },
+  "far": {
+   "file": "stCharger_far.glb",
+   "triangles": 22,
+   "min": [
+    -0.14,
+    -0.2,
+    0.0
+   ],
+   "max": [
+    0.148,
+    0.2,
+    1.72
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "bytes": 4320
+  }
+ },
+ "stRecycling": {
+  "near": {
+   "file": "stRecycling.glb",
+   "triangles": 2896,
+   "min": [
+    -0.765,
+    -1.625,
+    0.0
+   ],
+   "max": [
+    0.765,
+    1.625,
+    1.839
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "bytes": 130064
+  },
+  "far": {
+   "file": "stRecycling_far.glb",
+   "triangles": 86,
+   "min": [
+    -0.615,
+    -1.583,
+    0.05
+   ],
+   "max": [
+    0.76,
+    1.583,
+    1.65
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 6416
+  }
+ },
+ "stCabinet": {
+  "near": {
+   "file": "stCabinet.glb",
+   "triangles": 1392,
+   "min": [
+    -0.205,
+    -0.585,
+    -0.005
+   ],
+   "max": [
+    0.217,
+    0.585,
+    1.335
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "bytes": 125964
+  },
+  "far": {
+   "file": "stCabinet_far.glb",
+   "triangles": 30,
+   "min": [
+    -0.195,
+    -0.575,
+    0.0
+   ],
+   "max": [
+    0.195,
+    0.575,
+    1.33
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "bytes": 5008
+  }
+ },
+ "stSign": {
+  "near": {
+   "file": "stSign.glb",
+   "triangles": 1340,
+   "min": [
+    -0.16,
+    -0.3,
+    -0.02
+   ],
+   "max": [
+    0.16,
+    0.3,
+    2.768
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "bytes": 76680
+  },
+  "far": {
+   "file": "stSign_far.glb",
+   "triangles": 22,
+   "min": [
+    -0.03,
+    -0.3,
+    -0.02
+   ],
+   "max": [
+    0.046,
+    0.3,
+    2.75
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "bytes": 4000
+  }
+ },
+ "stFence": {
+  "near": {
+   "file": "stFence.glb",
+   "triangles": 170,
+   "min": [
+    -0.536,
+    -0.036,
+    0.004
+   ],
+   "max": [
+    0.5,
+    0.036,
+    1.074
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 11872
+  },
+  "far": {
+   "file": "stFence_far.glb",
+   "triangles": 18,
+   "min": [
+    -0.525,
+    -0.025,
+    0.0
+   ],
+   "max": [
+    0.5,
+    0.025,
+    1.04
+   ],
+   "materials": [
+    "st",
+    "stA"
+   ],
+   "bytes": 3916
+  }
+ },
+ "stFenceWood": {
+  "near": {
+   "file": "stFenceWood.glb",
+   "triangles": 222,
+   "min": [
+    -0.555,
+    -0.1,
+    0.008
+   ],
+   "max": [
+    0.5,
+    0.042,
+    1.017
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 19872
+  },
+  "far": {
+   "file": "stFenceWood_far.glb",
+   "triangles": 14,
+   "min": [
+    -0.545,
+    -0.09,
+    0.0
+   ],
+   "max": [
+    0.5,
+    0.031,
+    1.0
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 2572
+  }
+ },
+ "stWall": {
+  "near": {
+   "file": "stWall.glb",
+   "triangles": 220,
+   "min": [
+    -0.5,
+    -0.17,
+    0.0
+   ],
+   "max": [
+    0.5,
+    0.17,
+    1.595
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "bytes": 20164
+  },
+  "far": {
+   "file": "stWall_far.glb",
+   "triangles": 16,
+   "min": [
+    -0.5,
+    -0.17,
+    0.0
+   ],
+   "max": [
+    0.5,
+    0.17,
+    1.595
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "bytes": 3728
+  }
+ },
+ "stTableSet": {
+  "near": {
+   "file": "stTableSet.glb",
+   "triangles": 840,
+   "min": [
+    -1.03,
+    -0.346,
+    -0.008
+   ],
+   "max": [
+    1.055,
+    0.346,
+    0.872
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 61680
+  },
+  "far": {
+   "file": "stTableSet_far.glb",
+   "triangles": 82,
+   "min": [
+    -1.022,
+    -0.35,
+    -0.007
+   ],
+   "max": [
+    1.048,
+    0.35,
+    0.858
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 6316
+  }
+ },
+ "stParasol": {
+  "near": {
+   "file": "stParasol.glb",
+   "triangles": 1420,
+   "min": [
+    -1.403,
+    -1.403,
+    0.015
+   ],
+   "max": [
+    1.403,
+    1.403,
+    2.69
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 76036
+  },
+  "far": {
+   "file": "stParasol_far.glb",
+   "triangles": 32,
+   "min": [
+    -1.386,
+    -1.386,
+    0.0
+   ],
+   "max": [
+    1.386,
+    1.386,
+    2.55
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 4548
+  }
+ },
+ "stManhole": {
+  "near": {
+   "file": "stManhole.glb",
+   "triangles": 36,
+   "min": [
+    -0.36,
+    -0.36,
+    0.006
+   ],
+   "max": [
+    0.36,
+    0.36,
+    0.006
+   ],
+   "materials": [
+    "stD"
+   ],
+   "bytes": 3120
+  },
+  "far": {
+   "file": "stManhole_far.glb",
+   "triangles": 4,
+   "min": [
+    -0.4,
+    -0.4,
+    0.006
+   ],
+   "max": [
+    0.4,
+    0.4,
+    0.006
+   ],
+   "materials": [
+    "stD"
+   ],
+   "bytes": 1628
+  }
+ },
+ "stTrash": {
+  "near": {
+   "file": "stTrash.glb",
+   "triangles": 1408,
+   "min": [
+    -0.335,
+    -0.61,
+    0.0
+   ],
+   "max": [
+    0.343,
+    0.63,
+    0.998
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "bytes": 93300
+  },
+  "far": {
+   "file": "stTrash_far.glb",
+   "triangles": 76,
+   "min": [
+    -0.314,
+    -0.61,
+    0.0
+   ],
+   "max": [
+    0.343,
+    0.63,
+    0.99
+   ],
+   "materials": [
+    "st"
+   ],
+   "bytes": 7940
+  }
+ },
+ "stFountain": {
+  "near": {
+   "file": "stFountain.glb",
+   "triangles": 3614,
+   "min": [
+    -1.93,
+    -1.93,
+    -0.02
+   ],
+   "max": [
+    1.93,
+    1.93,
+    1.63
+   ],
+   "materials": [
+    "st",
+    "stD"
+   ],
+   "bytes": 178872
+  },
+  "far": {
+   "file": "stFountain_far.glb",
+   "triangles": 146,
+   "min": [
+    -1.93,
+    -1.93,
+    0.0
+   ],
+   "max": [
+    1.93,
+    1.93,
+    1.6
+   ],
+   "materials": [
+    "stD"
+   ],
+   "bytes": 8448
+  }
+ }
+}

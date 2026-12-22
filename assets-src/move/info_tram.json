@@ -1,0 +1,44 @@
+{
+ "near": {
+  "triangles": 24204,
+  "dimensions": [
+   30.005,
+   2.83,
+   4.731
+  ],
+  "min": [
+   -15.003,
+   -1.415,
+   0.006
+  ],
+  "bytes": 683548,
+  "primitives": [
+   "paint",
+   "glass",
+   "lampF",
+   "lampR",
+   "trim"
+  ]
+ },
+ "far": {
+  "triangles": 772,
+  "dimensions": [
+   29.995,
+   2.399,
+   3.35
+  ],
+  "min": [
+   -14.997,
+   -1.2,
+   0.2
+  ],
+  "bytes": 36012,
+  "primitives": [
+   "paint",
+   "glass",
+   "lampF",
+   "lampR",
+   "trim"
+  ]
+ }
+}

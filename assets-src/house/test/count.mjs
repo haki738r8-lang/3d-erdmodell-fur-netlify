@@ -1,0 +1,6 @@
+// Zählt Dreiecke mit echten Kacheln (node, ohne Browser)
+import { VectorTile, classifyRings } from '@mapbox/vector-tile'
+import { buildHouse, detailHouses } from '../../../src/houses.js'
+import { Mesh } from '../../../src/mesh.js'
+const T = { rect: [[0, 0], [16, 0], [16, 11], [0, 11]], L: [[0, 0], [24, 0], [24, 11], [11, 11], [11, 25], [0, 25]] }
+for (const [n, lon, lat, st, h, roof] of [['paris', 2.33, 48.87, 2, 20, 'mansard'], ['berlin', 13.41, 52.53, 0, 18, 'hip'], ['dorf', 11, 49, 0, 7.5, 'gable'], ['ny', -74, 40.73, 1, 20, 'flat'], ['rom', 12.5, 41.9, 0, 16, 'hip'], ['bau', 13.4, 52.5, 8, 8, 'gable']]) for (const k in T) { let A = 0, B = 0, N = 40, t0 = performance.now(), bad = 0; for (let i = 0; i < N; i++) { const b = { ring: T[k], holes: [], z0: 0, h, minh: 0, st: st === 8 ? 0 : st, fmat: st === 8 ? 'timber_framing' : undefined, seed: (i * 25 + 3) / 1024, wc: [200, 190, 170], rc: [146, 92, 74], roof, area: k === 'L' ? 418 : 176, lon, lat }, m = new Mesh(); buildHouse(m, b); A += m.m / 3; const q = new Mesh(); detailHouses(q, [b], [-8, 20, 0], lon, lat, 110); B += q.m / 3; for (const w of [m, q]) for (let j = 0; j < w.n * 3; j++) if (!isFinite(w.pos[j])) bad++ } console.log(n, k, 'haus', A / N | 0, 'detail', B / N | 0, 'NaN', bad, ((performance.now() - t0) / N).toFixed(1) + 'ms') }

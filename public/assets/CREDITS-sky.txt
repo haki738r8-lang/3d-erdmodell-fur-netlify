@@ -1,0 +1,4 @@
+skNoise.webp, skWaves.webp: selbst erzeugt mit assets-src/sky/gen.py, keine fremden Quellen.
+src/clouds.js, src/water.js: eigener Code.
+Live-Wolkenkarte (zur Laufzeit geladen, nicht enthalten): clouds.matteason.co.uk, Matt Eason, Daten: EUMETSAT.
+  https://clouds.matteason.co.uk/  (Nennung "Wolken: EUMETSAT, Matt Eason" muss auf der Seite sichtbar bleiben)

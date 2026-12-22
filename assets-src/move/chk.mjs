@@ -1,0 +1,4 @@
+import {NodeIO} from '@gltf-transform/core';import fs from 'fs';const A='/home/user/erde/public/assets/';const io=new NodeIO();let n=0;
+for(const f of fs.readdirSync(A).filter(f=>/^mv.*\.glb$/.test(f))){const d=await io.read(A+f),r=d.getRoot();let bad='';for(const m of r.listMeshes())for(const p of m.listPrimitives()){const c=p.getAttribute('POSITION').getCount();for(const s of p.listSemantics()){const a=p.getAttribute(s);if(a.getCount()!==c)bad+=s;for(const x of a.getArray())if(!Number.isFinite(x)){bad+='nan';break}}let mx=0;for(const i of p.getIndices().getArray())if(i>mx)mx=i;if(mx>=c)bad+=' idx'}
+const t=r.listTextures().map(t=>t.getImage()?.length>0);if(bad||t.includes(false)||r.listExtensionsUsed().length)console.log('BAD',f,bad,t,r.listExtensionsUsed().map(e=>e.extensionName));n++}
+console.log('ok files',n)

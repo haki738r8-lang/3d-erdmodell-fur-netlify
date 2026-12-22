@@ -1,0 +1,1 @@
+(()=>{const a=__app;return {alt:a.S.alt,tl:a.viewer.scene.globe.tilesLoaded,tiles:[...a.tiles.values()].map(t=>t.state+t.houses),jobs:a.jobs.size,sets:[...a.props.sets.entries()].filter(e=>e[1].m).length,busy:a.props.busy,grass:a.gr.n}})()

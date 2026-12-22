@@ -1,0 +1,5 @@
+import {createRequire} from 'module';import http from 'http';import fs from 'fs';const {chromium}=createRequire('/')('playwright')
+const B='/home/user/erde/';const mt={html:'text/html',js:'text/javascript',webp:'image/webp',glb:'model/gltf-binary'}
+const sv=http.createServer((q,r)=>{let u=q.url.split('?')[0];let f=u.startsWith('/gl/')?B+'assets-src/veg'+u:u.startsWith('/assets/')?B+'public'+u:null;if(!f||!fs.existsSync(f)){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':mt[f.split('.').pop()]||'text/plain'});r.end(fs.readFileSync(f))}).listen(0)
+const [,,out,js,w='1200',h='700']=process.argv;const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});const p=await b.newPage({viewport:{width:+w,height:+h}});p.on('console',m=>/GL Driver|GPU stall/.test(m.text())||console.log(m.text().slice(0,200)));p.on('pageerror',e=>console.log(String(e)))
+await p.goto(`http://localhost:${sv.address().port}/gl/index.html`);await p.waitForFunction(()=>window.ready);console.log(out,'tris',await p.evaluate(js));await p.screenshot({path:out,timeout:90000});await b.close();sv.close()

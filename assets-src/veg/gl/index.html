@@ -1,0 +1,12 @@
+<!doctype html><body style="margin:0"><script type="importmap">{"imports":{"three":"/gl/node_modules/three/build/three.module.js"}}</script><script type="module">
+import * as THREE from 'three';import {GLTFLoader} from '/gl/node_modules/three/examples/jsm/loaders/GLTFLoader.js'
+const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(innerWidth,innerHeight);document.body.append(R.domElement);R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap
+const S=new THREE.Scene();S.background=new THREE.Color(.72,.82,.94);S.fog=new THREE.Fog(S.background,80,900)
+S.add(new THREE.HemisphereLight(0xcfe0ff,0x7a755f,1.7));const D=new THREE.DirectionalLight(0xfff0d8,2.8);D.position.set(-40,-50,60);D.castShadow=true;D.shadow.mapSize.set(2048,2048);Object.assign(D.shadow.camera,{left:-60,right:60,top:60,bottom:-60,far:250});D.shadow.bias=-.002;S.add(D)
+const cam=new THREE.PerspectiveCamera(50,innerWidth/innerHeight,.1,3000);cam.up.set(0,0,1);const L=new GLTFLoader(),cache={}
+const load=n=>cache[n]??=new Promise((ok,no)=>L.load('/assets/'+n+'.glb',g=>{const o=[];g.scene.traverse(m=>{if(m.isMesh){m.material.onBeforeCompile=s=>{s.fragmentShader=s.fragmentShader.replace('#include <normal_fragment_begin>','vec3 normal=normalize(vNormal);vec3 nonPerturbedNormal=normal;')};m.material.map.anisotropy=4;o.push(m)}});ok(o)},0,no))
+window.go=async(c,t,fov,items,ground)=>{const W=[];cam.fov=fov;cam.position.set(...c);cam.lookAt(...t);cam.updateProjectionMatrix();D.target.position.set(...t);S.add(D.target);D.position.set(t[0]-40,t[1]-50,60)
+const g=new THREE.Mesh(new THREE.PlaneGeometry(4000,4000),new THREE.MeshLambertMaterial({color:ground||0x77777a}));g.receiveShadow=true;S.add(g);const by={}
+for(const [n,x,y,r=0,s=1] of items){if(n=='man'){const b=new THREE.Mesh(new THREE.BoxGeometry(.45,.28,1.8),new THREE.MeshLambertMaterial({color:0xb03028}));b.position.set(x,y,.9);b.castShadow=true;S.add(b);continue}(by[n]??=[]).push([x,y,r,s])}
+let tri=0;for(const n in by)for(const m of await load(n)){const I=new THREE.InstancedMesh(m.geometry,m.material,by[n].length);by[n].forEach(([x,y,r,s],i)=>I.setMatrixAt(i,new THREE.Matrix4().compose(new THREE.Vector3(x,y,0),new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0,0,1),r),new THREE.Vector3(s,s,s))));I.castShadow=!/Grass|far/.test(n);I.receiveShadow=!/far/.test(n);I.frustumCulled=false;S.add(I);tri+=m.geometry.index.count/3*by[n].length}
+R.render(S,cam);return tri};window.ready=1</script>

@@ -1,0 +1,13 @@
+gdAsphalt.webp: "asphalt_04", Poly Haven, https://polyhaven.com/a/asphalt_04, CC0, Farbe angepasst
+gdAsphaltOld.webp: "clean_asphalt", Poly Haven, https://polyhaven.com/a/clean_asphalt, CC0, Farbe angepasst
+gdSlab.webp: "concrete_pavement", Poly Haven, https://polyhaven.com/a/concrete_pavement, CC0, Farbe angepasst
+gdPaver.webp: "concrete_pavers", Poly Haven, https://polyhaven.com/a/concrete_pavers, CC0, Farbe angepasst
+gdCobble.webp: "cobblestone_floor_08", Poly Haven, https://polyhaven.com/a/cobblestone_floor_08, CC0, Farbe angepasst
+gdFan.webp: "patterned_cobblestone", Poly Haven, https://polyhaven.com/a/patterned_cobblestone, CC0, Farbe angepasst
+gdGrass.webp: "forrest_ground_01", Poly Haven, https://polyhaven.com/a/forrest_ground_01, CC0, Farbe angepasst
+gdGrass2.webp: "leafy_grass", Poly Haven, https://polyhaven.com/a/leafy_grass, CC0, Farbe angepasst
+gdForest.webp: "forest_leaves_02", Poly Haven, https://polyhaven.com/a/forest_leaves_02, CC0, Farbe angepasst
+gdGravel.webp: "stadium_limestone_gravel_floor", Poly Haven, https://polyhaven.com/a/stadium_limestone_gravel_floor, CC0, Farbe angepasst
+gdSand.webp: "playground_sand", Poly Haven, https://polyhaven.com/a/playground_sand, CC0, Farbe angepasst
+gdTrack.webp: "rubberized_track", Poly Haven, https://polyhaven.com/a/rubberized_track, CC0, Farbe angepasst
+gdSoil.webp: "farm_soil", Poly Haven, https://polyhaven.com/a/farm_soil, CC0, Farbe angepasst

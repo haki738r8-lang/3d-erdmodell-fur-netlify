@@ -1,0 +1,492 @@
+{
+ "vegA_near": {
+  "file": "vegA_near.glb",
+  "triangles": 10084,
+  "dimensions": [
+   9.9,
+   10.5,
+   12.69
+  ],
+  "bytes": 595100,
+  "min": [
+   -4.7,
+   -4.94,
+   -0.01
+  ],
+  "max": [
+   5.2,
+   5.56,
+   12.69
+  ],
+  "textures": [
+   "vegBarkA.webp",
+   "vegLeafAC.webp"
+  ],
+  "drawCalls": 2
+ },
+ "vegA_mid": {
+  "file": "vegA_mid.glb",
+  "triangles": 1504,
+  "dimensions": [
+   11.15,
+   11.45,
+   13.58
+  ],
+  "bytes": 94848,
+  "min": [
+   -5.24,
+   -5.48,
+   -0.01
+  ],
+  "max": [
+   5.92,
+   5.97,
+   13.57
+  ],
+  "textures": [
+   "vegLeafAC.webp"
+  ],
+  "drawCalls": 1
+ },
+ "vegAw_near": {
+  "file": "vegAw_near.glb",
+  "triangles": 9088,
+  "dimensions": [
+   10.49,
+   11.12,
+   13.25
+  ],
+  "bytes": 415160,
+  "min": [
+   -5.05,
+   -5.2,
+   -0.01
+  ],
+  "max": [
+   5.44,
+   5.92,
+   13.24
+  ],
+  "textures": [
+   "vegBarkA.webp",
+   "vegTwig.webp"
+  ],
+  "drawCalls": 2
+ },
+ "vegAw_mid": {
+  "file": "vegAw_mid.glb",
+  "triangles": 1410,
+  "dimensions": [
+   11.03,
+   11.49,
+   13.26
+  ],
+  "bytes": 75708,
+  "min": [
+   -5.4,
+   -5.54,
+   -0.01
+  ],
+  "max": [
+   5.63,
+   5.96,
+   13.26
+  ],
+  "textures": [
+   "vegTwig.webp"
+  ],
+  "drawCalls": 1
+ },
+ "vegB_near": {
+  "file": "vegB_near.glb",
+  "triangles": 11898,
+  "dimensions": [
+   14.93,
+   16.35,
+   17.23
+  ],
+  "bytes": 672648,
+  "min": [
+   -8.23,
+   -8.09,
+   -0.01
+  ],
+  "max": [
+   6.71,
+   8.26,
+   17.22
+  ],
+  "textures": [
+   "vegBarkB.webp",
+   "vegLeafBS.webp"
+  ],
+  "drawCalls": 2
+ },
+ "vegB_mid": {
+  "file": "vegB_mid.glb",
+  "triangles": 1798,
+  "dimensions": [
+   16.66,
+   18.05,
+   17.87
+  ],
+  "bytes": 111660,
+  "min": [
+   -8.98,
+   -9.16,
+   -0.01
+  ],
+  "max": [
+   7.68,
+   8.89,
+   17.87
+  ],
+  "textures": [
+   "vegLeafBS.webp"
+  ],
+  "drawCalls": 1
+ },
+ "vegBw_near": {
+  "file": "vegBw_near.glb",
+  "triangles": 11534,
+  "dimensions": [
+   15.77,
+   17.22,
+   17.5
+  ],
+  "bytes": 493052,
+  "min": [
+   -8.59,
+   -8.45,
+   -0.01
+  ],
+  "max": [
+   7.18,
+   8.77,
+   17.49
+  ],
+  "textures": [
+   "vegBarkB.webp",
+   "vegTwig.webp"
+  ],
+  "drawCalls": 2
+ },
+ "vegBw_mid": {
+  "file": "vegBw_mid.glb",
+  "triangles": 1924,
+  "dimensions": [
+   16.02,
+   17.98,
+   18.01
+  ],
+  "bytes": 94704,
+  "min": [
+   -9.06,
+   -8.83,
+   -0.01
+  ],
+  "max": [
+   6.96,
+   9.15,
+   18.01
+  ],
+  "textures": [
+   "vegTwig.webp"
+  ],
+  "drawCalls": 1
+ },
+ "vegC_near": {
+  "file": "vegC_near.glb",
+  "triangles": 10236,
+  "dimensions": [
+   5.19,
+   5.59,
+   14.83
+  ],
+  "bytes": 612176,
+  "min": [
+   -2.47,
+   -2.81,
+   -0.0
+  ],
+  "max": [
+   2.72,
+   2.79,
+   14.82
+  ],
+  "textures": [
+   "vegBarkC.webp",
+   "vegLeafAC.webp"
+  ],
+  "drawCalls": 2
+ },
+ "vegC_mid": {
+  "file": "vegC_mid.glb",
+  "triangles": 1454,
+  "dimensions": [
+   6.39,
+   6.61,
+   15.36
+  ],
+  "bytes": 90300,
+  "min": [
+   -3.16,
+   -3.51,
+   -0.0
+  ],
+  "max": [
+   3.23,
+   3.09,
+   15.36
+  ],
+  "textures": [
+   "vegLeafAC.webp"
+  ],
+  "drawCalls": 1
+ },
+ "vegCw_near": {
+  "file": "vegCw_near.glb",
+  "triangles": 9108,
+  "dimensions": [
+   5.54,
+   6.14,
+   15.08
+  ],
+  "bytes": 418340,
+  "min": [
+   -2.63,
+   -3.06,
+   -0.0
+  ],
+  "max": [
+   2.91,
+   3.08,
+   15.08
+  ],
+  "textures": [
+   "vegBarkC.webp",
+   "vegTwig.webp"
+  ],
+  "drawCalls": 2
+ },
+ "vegCw_mid": {
+  "file": "vegCw_mid.glb",
+  "triangles": 1282,
+  "dimensions": [
+   6.27,
+   6.79,
+   15.32
+  ],
+  "bytes": 68100,
+  "min": [
+   -3.31,
+   -3.43,
+   -0.0
+  ],
+  "max": [
+   2.96,
+   3.36,
+   15.32
+  ],
+  "textures": [
+   "vegTwig.webp"
+  ],
+  "drawCalls": 1
+ },
+ "vegD_near": {
+  "file": "vegD_near.glb",
+  "triangles": 3466,
+  "dimensions": [
+   3.04,
+   3.24,
+   5.61
+  ],
+  "bytes": 234288,
+  "min": [
+   -1.37,
+   -1.57,
+   -0.0
+  ],
+  "max": [
+   1.67,
+   1.67,
+   5.61
+  ],
+  "textures": [
+   "vegBarkA.webp",
+   "vegLeafAC.webp"
+  ],
+  "drawCalls": 2
+ },
+ "vegD_mid": {
+  "file": "vegD_mid.glb",
+  "triangles": 640,
+  "dimensions": [
+   3.27,
+   3.57,
+   5.82
+  ],
+  "bytes": 44632,
+  "min": [
+   -1.55,
+   -1.89,
+   -0.0
+  ],
+  "max": [
+   1.72,
+   1.68,
+   5.82
+  ],
+  "textures": [
+   "vegLeafAC.webp"
+  ],
+  "drawCalls": 1
+ },
+ "vegDw_near": {
+  "file": "vegDw_near.glb",
+  "triangles": 1644,
+  "dimensions": [
+   3.2,
+   3.32,
+   5.86
+  ],
+  "bytes": 90432,
+  "min": [
+   -1.48,
+   -1.72,
+   -0.0
+  ],
+  "max": [
+   1.72,
+   1.6,
+   5.86
+  ],
+  "textures": [
+   "vegBarkA.webp",
+   "vegTwig.webp"
+  ],
+  "drawCalls": 2
+ },
+ "vegDw_mid": {
+  "file": "vegDw_mid.glb",
+  "triangles": 460,
+  "dimensions": [
+   3.54,
+   3.49,
+   6.0
+  ],
+  "bytes": 29140,
+  "min": [
+   -1.67,
+   -1.68,
+   -0.0
+  ],
+  "max": [
+   1.87,
+   1.81,
+   5.99
+  ],
+  "textures": [
+   "vegTwig.webp"
+  ],
+  "drawCalls": 1
+ },
+ "vegP_near": {
+  "file": "vegP_near.glb",
+  "triangles": 8132,
+  "dimensions": [
+   7.2,
+   7.58,
+   14.57
+  ],
+  "bytes": 386420,
+  "min": [
+   -3.65,
+   -3.91,
+   -0.17
+  ],
+  "max": [
+   3.54,
+   3.67,
+   14.4
+  ],
+  "textures": [
+   "vegBarkP.webp",
+   "vegLeafPT.webp"
+  ],
+  "drawCalls": 2
+ },
+ "vegP_mid": {
+  "file": "vegP_mid.glb",
+  "triangles": 1464,
+  "dimensions": [
+   7.38,
+   7.24,
+   15.34
+  ],
+  "bytes": 76140,
+  "min": [
+   -3.74,
+   -3.68,
+   -0.94
+  ],
+  "max": [
+   3.63,
+   3.56,
+   14.4
+  ],
+  "textures": [
+   "vegLeafPT.webp"
+  ],
+  "drawCalls": 1
+ },
+ "vegT_near": {
+  "file": "vegT_near.glb",
+  "triangles": 7552,
+  "dimensions": [
+   6.92,
+   7.19,
+   10.75
+  ],
+  "bytes": 265936,
+  "min": [
+   -3.13,
+   -3.43,
+   -0.02
+  ],
+  "max": [
+   3.78,
+   3.76,
+   10.73
+  ],
+  "textures": [
+   "vegBarkT.webp",
+   "vegLeafPT.webp"
+  ],
+  "drawCalls": 2
+ },
+ "vegT_mid": {
+  "file": "vegT_mid.glb",
+  "triangles": 848,
+  "dimensions": [
+   6.85,
+   7.02,
+   10.5
+  ],
+  "bytes": 34096,
+  "min": [
+   -2.98,
+   -3.57,
+   -0.01
+  ],
+  "max": [
+   3.87,
+   3.46,
+   10.49
+  ],
+  "textures": [
+   "vegLeafPT.webp"
+  ],
+  "drawCalls": 1
+ }
+}

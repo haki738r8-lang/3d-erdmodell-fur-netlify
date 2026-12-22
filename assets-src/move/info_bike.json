@@ -1,0 +1,1 @@
+{"near": {"triangles": 2480, "dimensions": [1.776, 0.662, 1.089], "min": [-0.891, -0.243, 0.003], "bytes": 84764, "primitives": ["paint", "lampF", "lampR", "trim"]}, "far": {"triangles": 152, "dimensions": [1.76, 0.607, 1.069], "min": [-0.875, -0.212, 0.016], "bytes": 8144, "primitives": ["paint", "trim"]}}

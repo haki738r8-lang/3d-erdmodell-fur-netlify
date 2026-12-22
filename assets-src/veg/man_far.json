@@ -1,0 +1,242 @@
+{
+ "vegA_far": {
+  "file": "vegA_far.glb",
+  "triangles": 20,
+  "dimensions": [
+   11.23,
+   11.23,
+   12.81
+  ],
+  "bytes": 2808,
+  "min": [
+   -5.61,
+   -5.61,
+   0.0
+  ],
+  "max": [
+   5.61,
+   5.61,
+   12.81
+  ],
+  "textures": [
+   "vegFar.webp"
+  ],
+  "drawCalls": 1
+ },
+ "vegB_far": {
+  "file": "vegB_far.glb",
+  "triangles": 20,
+  "dimensions": [
+   16.95,
+   16.95,
+   17.43
+  ],
+  "bytes": 2804,
+  "min": [
+   -8.47,
+   -8.47,
+   0.0
+  ],
+  "max": [
+   8.47,
+   8.47,
+   17.43
+  ],
+  "textures": [
+   "vegFar.webp"
+  ],
+  "drawCalls": 1
+ },
+ "vegC_far": {
+  "file": "vegC_far.glb",
+  "triangles": 20,
+  "dimensions": [
+   5.67,
+   5.67,
+   14.97
+  ],
+  "bytes": 2808,
+  "min": [
+   -2.83,
+   -2.83,
+   0.0
+  ],
+  "max": [
+   2.83,
+   2.83,
+   14.97
+  ],
+  "textures": [
+   "vegFar.webp"
+  ],
+  "drawCalls": 1
+ },
+ "vegD_far": {
+  "file": "vegD_far.glb",
+  "triangles": 20,
+  "dimensions": [
+   3.38,
+   3.38,
+   5.67
+  ],
+  "bytes": 2808,
+  "min": [
+   -1.69,
+   -1.69,
+   0.0
+  ],
+  "max": [
+   1.69,
+   1.69,
+   5.67
+  ],
+  "textures": [
+   "vegFar.webp"
+  ],
+  "drawCalls": 1
+ },
+ "vegP_far": {
+  "file": "vegP_far.glb",
+  "triangles": 20,
+  "dimensions": [
+   7.9,
+   7.9,
+   14.54
+  ],
+  "bytes": 2812,
+  "min": [
+   -3.95,
+   -3.95,
+   0.0
+  ],
+  "max": [
+   3.95,
+   3.95,
+   14.54
+  ],
+  "textures": [
+   "vegFar.webp"
+  ],
+  "drawCalls": 1
+ },
+ "vegT_far": {
+  "file": "vegT_far.glb",
+  "triangles": 20,
+  "dimensions": [
+   7.64,
+   7.64,
+   10.84
+  ],
+  "bytes": 2808,
+  "min": [
+   -3.82,
+   -3.82,
+   0.0
+  ],
+  "max": [
+   3.82,
+   3.82,
+   10.84
+  ],
+  "textures": [
+   "vegFar.webp"
+  ],
+  "drawCalls": 1
+ },
+ "vegAw_far": {
+  "file": "vegAw_far.glb",
+  "triangles": 20,
+  "dimensions": [
+   11.95,
+   11.95,
+   13.38
+  ],
+  "bytes": 2816,
+  "min": [
+   -5.98,
+   -5.98,
+   0.0
+  ],
+  "max": [
+   5.98,
+   5.98,
+   13.38
+  ],
+  "textures": [
+   "vegFarW.webp"
+  ],
+  "drawCalls": 1
+ },
+ "vegBw_far": {
+  "file": "vegBw_far.glb",
+  "triangles": 20,
+  "dimensions": [
+   17.72,
+   17.72,
+   17.67
+  ],
+  "bytes": 2812,
+  "min": [
+   -8.86,
+   -8.86,
+   0.0
+  ],
+  "max": [
+   8.86,
+   8.86,
+   17.67
+  ],
+  "textures": [
+   "vegFarW.webp"
+  ],
+  "drawCalls": 1
+ },
+ "vegCw_far": {
+  "file": "vegCw_far.glb",
+  "triangles": 20,
+  "dimensions": [
+   6.23,
+   6.23,
+   15.23
+  ],
+  "bytes": 2812,
+  "min": [
+   -3.11,
+   -3.11,
+   0.0
+  ],
+  "max": [
+   3.11,
+   3.11,
+   15.23
+  ],
+  "textures": [
+   "vegFarW.webp"
+  ],
+  "drawCalls": 1
+ },
+ "vegDw_far": {
+  "file": "vegDw_far.glb",
+  "triangles": 20,
+  "dimensions": [
+   3.48,
+   3.48,
+   5.92
+  ],
+  "bytes": 2816,
+  "min": [
+   -1.74,
+   -1.74,
+   0.0
+  ],
+  "max": [
+   1.74,
+   1.74,
+   5.92
+  ],
+  "textures": [
+   "vegFarW.webp"
+  ],
+  "drawCalls": 1
+ }
+}

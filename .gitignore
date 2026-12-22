@@ -1,0 +1,18 @@
+node_modules
+dist
+dist-*
+out
+*.zip
+.env*
+*.pem
+*.key
+.netlify
+
+# Testbilder
+test/*.png
+test/*.jpg
+
+# Rohdaten der Modell-Skripte (nur Code wird gespeichert)
+venv
+assets-src/**/tex/
+assets-src/**/ph/

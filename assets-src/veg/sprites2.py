@@ -1,0 +1,20 @@
+
+from sprites_fn import *
+P=dict(scale=396)
+sprite('periwinkle_plant',(113,93,212,196),'pwf',open_=3,**P)
+sprite('periwinkle_plant',(116,308,244,388),'pwl0',rot=65,open_=5,**P)
+sprite('periwinkle_plant',(236,308,350,388),'pwl1',rot=60,open_=5,**P)
+sprite('celandine_01',(110,290,164,348),'celf',open_=3,**P)
+sprite('dandelion_01',(228,6,312,100),'danf',open_=0,**P)
+sprite('dandelion_01',(8,86,66,366),'dan0',open_=7,tint=(74,104,42),**P)
+def recol(src,dst,f):
+    a=np.asarray(Image.open(f'spr/{src}.png')).astype(float); m=a[...,3]>0; a[...,:3]=np.clip(f(a[...,:3]),0,255); Image.fromarray(a.astype('u1'),'RGBA').save(f'spr/{dst}.png')
+lum=lambda c:c.mean(-1,keepdims=True)
+recol('pwf','pww',lambda c:lum(c)*.6*np.array([1,.99,.95])+128)
+recol('pwf','pwr',lambda c:np.stack([lum(c)[...,0]*1.25+20,c[...,1]*.35,c[...,2]*.40],-1))
+recol('danf','tagf',lambda c:c*np.array([1,.92,.8])); recol('danf','tago',lambda c:c*np.array([1.,.52,.3]))
+recol('celf','daif',lambda c:np.clip(lum(c)*.75+105,0,255)*np.array([1,1,.97]))
+a=np.asarray(Image.open('spr/daif.png')).copy(); yy,xx=np.nonzero(a[...,3]>128); cy,cx=yy.mean(),xx.mean(); Y,X=np.mgrid[0:256,0:256]; a[np.hypot(Y-cy,X-cx)<34,:3]=(214,168,40); Image.fromarray(a,'RGBA').save('spr/daif.png')
+recol('pwf','popf',lambda c:np.stack([lum(c)[...,0]*1.2+15,c[...,1]*.22,c[...,2]*.12],-1))
+a=np.asarray(Image.open('spr/popf.png')).copy(); a[np.hypot(Y-120,X-128)<20,:3]=(28,24,22); Image.fromarray(a,'RGBA').save('spr/popf.png')
+recol('pwl0','pwl0',lambda c:c*.9); recol('pwl1','pwl1',lambda c:c*1.0)

@@ -1,0 +1,18 @@
+Vegetation (veg*.glb, veg*.webp)
+Models: own work (procedural trees, twigs, blades, impostor bakes; generator in assets-src/veg).
+Scanned source textures: Poly Haven, https://polyhaven.com, licence CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Leaves, needles, flowers:
+  https://polyhaven.com/a/shrub_01            linden and hornbeam leaves  - by Rico Cilliers
+  https://polyhaven.com/a/shrub_03            linden leaves  - by Rico Cilliers
+  https://polyhaven.com/a/shrub_04            shrub and hedge leaves  - by Rico Cilliers
+  https://polyhaven.com/a/fir_tree_01         fir twigs  - by Rob Tuytel, Rico Cilliers
+  https://polyhaven.com/a/periwinkle_plant    flower bed leaves and blossoms  - by Amal Kumar
+  https://polyhaven.com/a/celandine_01        meadow blossoms  - by Rob Tuytel, Rico Cilliers
+  https://polyhaven.com/a/dandelion_01        dandelion rosette and blossoms  - by Rob Tuytel, Rico Cilliers
+Bark:
+  https://polyhaven.com/a/bark_brown_02            vegBarkA (linden, young tree, stakes)  - by Rob Tuytel
+  https://polyhaven.com/a/japanese_zelkova_bark    vegBarkB (plane; patches painted procedurally)  - by Charlotte Baglioni
+  https://polyhaven.com/a/japanese_hackberry_bark  vegBarkC (hornbeam)  - by Charlotte Baglioni
+  https://polyhaven.com/a/pine_bark                vegBarkP (fir)  - by Dimitrios Savva
+  https://polyhaven.com/a/palm_bark                vegBarkT (palm)  - by Charlotte Baglioni
+Plane tree leaves, clover, grass blades, palm fronds and winter twigs are own work.

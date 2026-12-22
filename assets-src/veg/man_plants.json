@@ -1,0 +1,146 @@
+{
+ "vegGrass": {
+  "file": "vegGrass.glb",
+  "triangles": 241,
+  "dimensions": [
+   1.25,
+   1.24,
+   0.14
+  ],
+  "bytes": 20056,
+  "min": [
+   -0.61,
+   -0.64,
+   -0.01
+  ],
+  "max": [
+   0.64,
+   0.6,
+   0.13
+  ],
+  "textures": [
+   "vegGround.webp"
+  ],
+  "drawCalls": 1
+ },
+ "vegGrassTall": {
+  "file": "vegGrassTall.glb",
+  "triangles": 196,
+  "dimensions": [
+   1.31,
+   1.33,
+   0.53
+  ],
+  "bytes": 14136,
+  "min": [
+   -0.66,
+   -0.64,
+   -0.01
+  ],
+  "max": [
+   0.66,
+   0.69,
+   0.52
+  ],
+  "textures": [
+   "vegGround.webp"
+  ],
+  "drawCalls": 1
+ },
+ "vegFlowers": {
+  "file": "vegFlowers.glb",
+  "triangles": 254,
+  "dimensions": [
+   1.26,
+   1.29,
+   0.35
+  ],
+  "bytes": 21392,
+  "min": [
+   -0.64,
+   -0.64,
+   -0.03
+  ],
+  "max": [
+   0.63,
+   0.65,
+   0.32
+  ],
+  "textures": [
+   "vegGround.webp"
+  ],
+  "drawCalls": 1
+ },
+ "vegShrub_near": {
+  "file": "vegShrub_near.glb",
+  "triangles": 3300,
+  "dimensions": [
+   1.35,
+   1.47,
+   1.32
+  ],
+  "bytes": 202732,
+  "min": [
+   -0.62,
+   -0.69,
+   -0.12
+  ],
+  "max": [
+   0.73,
+   0.77,
+   1.19
+  ],
+  "textures": [
+   "vegLeafBS.webp"
+  ],
+  "drawCalls": 1
+ },
+ "vegShrub_mid": {
+  "file": "vegShrub_mid.glb",
+  "triangles": 518,
+  "dimensions": [
+   1.43,
+   1.54,
+   1.42
+  ],
+  "bytes": 37240,
+  "min": [
+   -0.69,
+   -0.76,
+   -0.2
+  ],
+  "max": [
+   0.74,
+   0.77,
+   1.21
+  ],
+  "textures": [
+   "vegLeafBS.webp"
+  ],
+  "drawCalls": 1
+ },
+ "vegHedge": {
+  "file": "vegHedge.glb",
+  "triangles": 668,
+  "dimensions": [
+   1.12,
+   0.86,
+   1.31
+  ],
+  "bytes": 53676,
+  "min": [
+   -0.56,
+   -0.43,
+   0.0
+  ],
+  "max": [
+   0.56,
+   0.43,
+   1.31
+  ],
+  "textures": [
+   "vegLeafBS.webp"
+  ],
+  "drawCalls": 1
+ }
+}

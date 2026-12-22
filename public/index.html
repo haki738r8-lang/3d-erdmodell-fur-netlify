@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Erde live</title>
+<meta name="description" content="Die ganze Erde in 3D, mit echten Häusern, echtem Tageslicht, Wetter und Flugverkehr.">
+<meta name="theme-color" content="#0d1113">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23123'/%3E%3Cpath d='M16 1a15 15 0 0 1 0 30 20 20 0 0 0 0-30' fill='%2355e0cf'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="cesium/Widgets/widgets.css">
+<link rel="stylesheet" href="style.css">
+<script>window.CESIUM_BASE_URL = 'cesium/'</script>
+<script src="cesium/Cesium.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<div id="globe" aria-label="3D-Erde"></div>
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<header>
+  <div class="brand"><strong>Erde live</strong><span id="where">Ganze Welt</span></div>
+  <form id="search" role="search">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/></svg>
+    <input id="q" type="search" placeholder="Stadt, Straße oder Ort suchen" aria-label="Ort suchen" autocomplete="off" enterkeyhint="search" role="combobox" aria-expanded="false" aria-controls="hits">
+    <ul id="hits" role="listbox" hidden></ul>
+  </form>
+  <div class="clock"><b id="time">--:--</b><span id="date"></span></div>
+</header>
+
+<aside id="place" class="panel left" aria-label="Ort">
+  <h2 id="pName">Ganze Welt</h2>
+  <p id="pSub" class="dim">Such einen Ort oder zoom hinein.</p>
+  <dl class="nums">
+    <div><dt>Ortszeit</dt><dd id="pTime">–</dd></div>
+    <div><dt>Temperatur</dt><dd id="pTemp">–</dd></div>
+    <div><dt>Wind</dt><dd id="pWind">–</dd></div>
+    <div><dt>Feinstaub PM2.5</dt><dd id="pAir">–</dd></div>
+  </dl>
+  <h3>Temperatur, 24 Stunden</h3>
+  <div id="curve" class="curve"></div>
+  <h3>Sonne</h3>
+  <div id="sun" class="sun"></div>
+  <p id="pWiki" class="wiki"></p>
+  <h3>Wahrzeichen in 3D</h3>
+  <div id="marks" class="chips"></div>
+</aside>
+
+<aside id="air" class="panel right" aria-label="Live-Daten">
+  <h2>Flugzeuge in der Luft</h2>
+  <p class="dim" id="aSub">Zoom in eine Region, dann erscheinen echte Flüge.</p>
+  <div id="hist" class="hist" aria-hidden="true"></div>
+  <table><thead><tr><th>Flug</th><th>Typ</th><th>Höhe</th><th>km/h</th></tr></thead><tbody id="flights"></tbody></table>
+  <h2 class="mt">Erdbeben heute</h2>
+  <table><tbody id="quakes"></tbody></table>
+</aside>
+
+<section id="card" class="panel" hidden aria-live="polite"><button class="x" data-close aria-label="Schließen">×</button><div id="cardBody"></div></section>
+
+<nav id="dock" aria-label="Steuerung">
+  <div class="time">
+    <button id="now" class="pill on" type="button">Jetzt</button>
+    <input id="shift" type="range" min="-12" max="12" step="0.1" value="0" aria-label="Uhrzeit verschieben">
+    <output id="shiftOut">Echtzeit</output>
+  </div>
+  <div class="row">
+    <div class="seg" id="mode" role="group" aria-label="Ansicht"><button data-v="normal">Normal</button><button data-v="live" class="on">Tag &amp; Nacht</button><button data-v="heat">Wärme</button></div>
+    <div class="seg" id="shape" role="group" aria-label="Form"><button data-v="3d" class="on">Kugel</button><button data-v="cv">Flach</button><button data-v="2d">Karte</button></div>
+    <div class="seg" id="move" role="group" aria-label="Bewegung"><button data-v="orbit" class="on">Umkreisen</button><button data-v="walk">Zu Fuß</button><button data-v="fly">Drohne</button></div>
+    <button class="pill" id="layersBtn" aria-expanded="false">Ebenen</button>
+    <button class="pill only-m" data-panel="place">Ort</button><button class="pill only-m" data-panel="air">Live</button>
+    <button class="pill" id="home">Ganze Erde</button>
+  </div>
+</nav>
+
+<section id="layers" class="panel" hidden aria-label="Ebenen">
+  <div class="tog">
+    <label><input type="checkbox" data-l="houses" checked>Häuser und Bäume</label>
+    <label><input type="checkbox" data-l="traffic" checked>Autos und Fußgänger</label>
+    <label><input type="checkbox" data-l="flights" checked>Flugzeuge (echt)</label>
+    <label><input type="checkbox" data-l="cams" checked>Kameras (echt)</label>
+    <label><input type="checkbox" data-l="clouds" checked>Wolken (echt)</label>
+    <label><input type="checkbox" data-l="weather" checked>Regen und Schnee</label>
+    <label><input type="checkbox" data-l="quakes" checked>Erdbeben (echt)</label>
+    <label><input type="checkbox" data-l="labels" checked>Städtenamen</label>
+    <label><input type="checkbox" data-l="shadows" checked>Schatten</label>
+  </div>
+  <label class="q">Grafik<select id="quality"><option value="low">Schnell</option><option value="mid">Ausgewogen</option><option value="high">Ultra</option></select></label>
+  <form id="photo">
+    <b>Fotorealistische Städte einschalten</b>
+    <p>Mit einem eigenen Schlüssel lädt die Seite Googles 3D-Aufnahmen echter Städte. Er bleibt nur in diesem Browser.</p>
+    <select id="keyType" aria-label="Schlüsselart"><option value="ion">Cesium ion Token</option><option value="google">Google Maps Schlüssel</option></select>
+    <input id="key" type="password" placeholder="Schlüssel einfügen" aria-label="Schlüssel" autocomplete="off">
+    <div><button class="pill on" type="submit">Einschalten</button><button class="pill" type="button" id="keyOff">Ausschalten</button></div>
+  </form>
+</section>
+
+<div id="stick" hidden><i></i></div>
+<p id="hint" hidden></p>
+<div id="toast" role="status"></div>
+<div id="legend" hidden><span>−30°</span><i></i><span>+45°</span></div>
+<footer id="credits"></footer>
+</body>
+</html>

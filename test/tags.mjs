@@ -1,0 +1,6 @@
+import {PMTiles} from 'pmtiles'; import {VectorTile} from '@mapbox/vector-tile'; import {PbfReader} from 'pbf'
+const p=new PMTiles('https://tiles.overturemaps.org/2026-12-16.0/base.pmtiles');const H=await p.getHeader();console.log(H.maxZoom)
+for(const [n,z,x,y] of [['berlin',13,4401,2686],['paris',13,4149,2818],['ny',13,2412,3078]]){const d=await p.getZxy(z,x,y);const v=new VectorTile(new PbfReader(new Uint8Array(d.data)));const S=(ln,cl,keys)=>{const l=v.layers[ln];if(!l)return;const c={};let n=0;for(let i=0;i<l.length;i++){const a=l.feature(i).properties;if(a.class!==cl)continue;n++;const t=JSON.parse(a.source_tags||'{}');for(const k in t)if(keys?keys.test(k):1)c[k+'='+String(t[k]).slice(0,30)]=(c[k+'='+String(t[k]).slice(0,30)]||0)+1}
+console.log(n+' '+cl,Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,28).map(e=>e.join(':')).join(' | '))}
+console.log('==',n,Object.keys(v.layers).map(k=>k+v.layers[k].length).join(' '))
+S('land','tree',/leaf|genus$|height|species$|crown|circum/);S('infrastructure','street_lamp',/direction|lamp|support|height/);S('infrastructure','bench',/direction|back|material/);S('infrastructure','crossing',/crossing/);S('land_use','playground',/playground|surface/);S('infrastructure','fence',/fence|height|material/);S('land_use','pitch',/sport|surface/)}

@@ -1,0 +1,15 @@
+Facade and roof textures (hsPlaster, hsBrick, hsStone, hsConcrete, hsWood, hsTile, hsBarrel, hsSlate .webp)
+Source: Poly Haven, https://polyhaven.com - Licence: CC0 1.0 (public domain), credit voluntary.
+RGB = albedo normalised to a neutral mean (tintable), A = high-passed height map. Script: assets-src/house/tex.py
+
+  hsPlaster   https://polyhaven.com/a/white_stucco              2.00 m
+  hsBrick     https://polyhaven.com/a/brick_wall_10             1.90 m
+  hsStone     https://polyhaven.com/a/sandstone_blocks_08       3.00 m
+  hsConcrete  https://polyhaven.com/a/concrete_wall_008         2.71 m
+  hsWood      https://polyhaven.com/a/weathered_plank_siding    1.57 m
+  hsTile      https://polyhaven.com/a/clay_roof_tiles_03        2.60 m
+  hsBarrel    https://polyhaven.com/a/clay_roof_tiles_02        2.50 m
+  hsSlate     https://polyhaven.com/a/roof_slates_03            3.00 x 2.17 m (cropped)
+
+hsSigns.webp: own work, invented shop names (assets-src/house/signs.py).
+Rendered with the fonts Liberation, Inter, Caladea, Carlito (SIL OFL), DejaVu (free licence) and GNU FreeFont (GPL with font exception).
